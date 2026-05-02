@@ -1,0 +1,2129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Полистиролбетон Алматы — Купить полистиролбетон по цене завода</title>
+<meta name="description" content="Завод полистиролбетона в Алматы. Калькулятор честной цены стены под ключ. Гарантия 1→3, доставка по Алматинской области.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg: #ffffff;
+    --bg-2: #f5f3ee;
+    --bg-3: #ebe7df;
+    --ink: #1a1a1a;
+    --ink-2: #333333;
+    --muted: #777777;
+    --line: #e5e5e5;
+    --line-2: #d4d0c8;
+    --red: #d22b2b;
+    --red-dk: #a82020;
+    --red-lt: #fde8e8;
+    --yellow: #f4c024;
+    --yellow-dk: #c89818;
+    --yellow-lt: #fff5d6;
+    --navy: #1e3a5f;
+    --good: #2d6a3e;
+    --bad: #b04030;
+    --warning: #b8800b;
+    --shadow-md: 0 4px 12px rgba(0,0,0,.08), 0 1px 3px rgba(0,0,0,.04);
+    --shadow-lg: 0 24px 48px -16px rgba(0,0,0,.18);
+    --shadow-red: 0 8px 24px rgba(210,43,43,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Manrope',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    overflow-x:hidden;
+  }
+
+  /* ============================================================
+     MODE SWITCHING
+     ============================================================ */
+  body[data-mode="client"] #view-manager{display:none}
+  body[data-mode="manager"] #view-client{display:none}
+  body[data-mode="manager"]{font-size:15px;line-height:1.5;background:var(--bg-2)}
+
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+  .m-container{max-width:1280px;margin:0 auto;padding:0 20px;position:relative}
+
+  /* ============================================================
+     HEADER (penoblocki style: phone left, logo center-ish, CTA right)
+     ============================================================ */
+  .top-strip{
+    background:var(--ink);color:#fff;
+    font-size:12px;padding:8px 0;
+  }
+  .top-strip-row{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  }
+  .top-strip-row .schedule{color:rgba(255,255,255,.7);font-size:12px}
+  .top-strip-row .schedule strong{color:#fff;font-weight:600}
+  .top-strip-row .top-phone{
+    color:#fff;text-decoration:none;font-weight:700;font-size:13px;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .top-strip-row .top-phone::before{content:"📞"}
+
+  header{
+    background:#fff;
+    border-bottom:3px solid var(--red);
+    position:sticky;top:0;z-index:50;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:78px;gap:16px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);
+    user-select:none;cursor:pointer;
+  }
+  .logo-mark{
+    width:48px;height:48px;border-radius:8px;
+    background:linear-gradient(135deg, var(--red), var(--red-dk));
+    display:grid;place-items:center;color:#fff;
+    font-size:24px;font-weight:900;line-height:1;
+    flex-shrink:0;
+    box-shadow:0 4px 12px rgba(210,43,43,.3);
+  }
+  .logo-text{display:flex;flex-direction:column;line-height:1.1}
+  .logo-text .top{font-size:18px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+  .logo-text .bot{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-top:2px}
+
+  .nav-right{display:flex;align-items:center;gap:14px}
+  .nav-phone{
+    display:none;
+    text-decoration:none;color:var(--ink);
+    font-weight:800;font-size:18px;letter-spacing:-.01em;
+  }
+  .nav-phone:hover{color:var(--red)}
+  .nav-phone .label{display:block;font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:1px}
+  @media(min-width:780px){.nav-phone{display:block}}
+
+  .btn-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--red);color:#fff;
+    padding:13px 22px;border-radius:6px;
+    font-family:inherit;font-weight:800;font-size:13px;
+    letter-spacing:.04em;text-transform:uppercase;
+    text-decoration:none;cursor:pointer;border:none;
+    transition:all .2s ease;
+    box-shadow:var(--shadow-red);
+    white-space:nowrap;
+  }
+  .btn-cta:hover{background:var(--red-dk);transform:translateY(-1px);box-shadow:0 12px 28px rgba(210,43,43,.35)}
+  .btn-cta::after{content:"→";font-weight:400;font-size:18px;line-height:1}
+
+  .btn-outline{
+    display:inline-flex;align-items:center;gap:8px;
+    background:transparent;color:var(--ink);
+    padding:12px 20px;border-radius:6px;
+    border:2px solid var(--ink);
+    font-family:inherit;font-weight:800;font-size:13px;
+    letter-spacing:.04em;text-transform:uppercase;
+    text-decoration:none;cursor:pointer;
+    transition:all .15s ease;white-space:nowrap;
+  }
+  .btn-outline:hover{background:var(--ink);color:#fff}
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero{
+    padding:48px 0 56px;
+    background:
+      linear-gradient(135deg, var(--bg-2) 0%, var(--bg) 60%);
+    position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;
+    top:-20%;right:-10%;width:50%;height:140%;
+    background:radial-gradient(circle, rgba(244,192,36,.15), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;gap:32px;align-items:center;
+    grid-template-columns:1fr;
+    position:relative;
+  }
+  @media(min-width:880px){.hero-grid{grid-template-columns:1.1fr 1fr;gap:48px}}
+
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:6px 14px;background:var(--red);color:#fff;
+    font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    border-radius:4px;margin-bottom:20px;
+  }
+  .hero-eyebrow::before{
+    content:"";width:6px;height:6px;background:#fff;border-radius:50%;
+    animation:pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+  .hero h1{
+    font-size:clamp(34px, 5.5vw, 58px);
+    font-weight:900;line-height:.98;letter-spacing:-.025em;
+    text-transform:uppercase;margin-bottom:16px;
+  }
+  .hero h1 .red{color:var(--red)}
+  .hero h1 .accent-line{
+    display:inline-block;position:relative;
+  }
+  .hero h1 .accent-line::after{
+    content:"";position:absolute;
+    left:0;right:0;bottom:.05em;height:.18em;
+    background:var(--yellow);z-index:-1;
+  }
+
+  .hero p.lead{
+    font-size:clamp(15px, 1.6vw, 17px);
+    color:var(--ink-2);max-width:540px;line-height:1.6;
+    margin-bottom:28px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:24px;font-size:13px;color:var(--muted);
+    padding-top:20px;border-top:1px solid var(--line);
+  }
+  .hero-meta strong{color:var(--ink);font-weight:800;font-size:18px;display:block;margin-bottom:2px}
+
+  .hero-visual{
+    aspect-ratio:1/1;
+    max-width:480px;margin:0 auto;
+    position:relative;
+  }
+  /* Stacked blocks SVG container */
+  .hero-visual svg{width:100%;height:100%;display:block;filter:drop-shadow(0 24px 32px rgba(0,0,0,.15))}
+
+  .hero-badge{
+    position:absolute;
+    bottom:16px;right:-8px;
+    background:var(--yellow);color:var(--ink);
+    border-radius:50%;
+    width:120px;height:120px;
+    display:grid;place-items:center;
+    text-align:center;font-weight:900;font-size:11px;
+    letter-spacing:.04em;text-transform:uppercase;line-height:1.2;
+    transform:rotate(-12deg);
+    box-shadow:0 12px 24px rgba(0,0,0,.15);
+    border:3px dashed var(--yellow-dk);
+    padding:14px;
+  }
+  .hero-badge .big{font-size:24px;display:block;line-height:1;margin-bottom:4px}
+  @media(max-width:880px){.hero-badge{width:100px;height:100px;font-size:10px;bottom:0;right:0}.hero-badge .big{font-size:20px}}
+
+  /* ============================================================
+     SECTION FRAMEWORK
+     ============================================================ */
+  .sec{padding:56px 0;position:relative}
+  .sec.alt{background:var(--bg-2)}
+  .sec-head{margin-bottom:36px;text-align:center}
+  .sec-num{
+    display:inline-block;
+    font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;
+    color:var(--red);letter-spacing:.15em;
+    margin-bottom:8px;
+  }
+  .sec-num::before{content:"— "}
+  .sec-num::after{content:" —"}
+  .sec-title{
+    font-size:clamp(28px, 4vw, 42px);
+    font-weight:900;letter-spacing:-.02em;line-height:1.05;
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .sec-title .red{color:var(--red)}
+  .sec-sub{
+    font-size:15px;color:var(--ink-2);max-width:680px;margin:0 auto;line-height:1.6;
+  }
+
+  /* ============================================================
+     ADVANTAGES (penoblocki signature: 3 numbered cards)
+     ============================================================ */
+  .adv-grid{
+    display:grid;gap:20px;
+    grid-template-columns:1fr;
+  }
+  @media(min-width:720px){.adv-grid{grid-template-columns:repeat(3,1fr)}}
+
+  .adv-card{
+    background:#fff;border:1px solid var(--line);
+    border-radius:8px;padding:32px 28px;
+    position:relative;overflow:hidden;
+    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .adv-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--red)}
+  .adv-num{
+    position:absolute;top:16px;right:20px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:48px;font-weight:700;color:var(--bg-3);
+    line-height:1;letter-spacing:-.02em;
+    user-select:none;
+  }
+  .adv-icon{
+    width:56px;height:56px;border-radius:8px;
+    background:var(--red-lt);color:var(--red);
+    display:grid;place-items:center;
+    margin-bottom:18px;font-size:28px;
+  }
+  .adv-card h3{
+    font-size:22px;font-weight:900;text-transform:uppercase;
+    letter-spacing:-.01em;margin-bottom:10px;
+  }
+  .adv-card p{font-size:14px;color:var(--ink-2);line-height:1.55}
+
+  /* ============================================================
+     TRUTH CARDS (compact, sets up calculator)
+     ============================================================ */
+  .truth-row{display:grid;gap:16px;grid-template-columns:1fr;margin-bottom:16px}
+  @media(min-width:720px){.truth-row{grid-template-columns:1fr 1fr;gap:20px}}
+  .truth-card{
+    background:#fff;border:1px solid var(--line);
+    border-radius:8px;padding:24px;position:relative;
+    border-top:4px solid var(--line);
+  }
+  .truth-card.them{border-top-color:var(--navy)}
+  .truth-card.us{border-top-color:var(--red);box-shadow:0 4px 16px rgba(210,43,43,.08)}
+  .truth-card .label{
+    font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    margin-bottom:8px;
+  }
+  .truth-card.them .label{color:var(--navy)}
+  .truth-card.us .label{color:var(--red)}
+  .truth-card h3{
+    font-size:22px;font-weight:900;text-transform:uppercase;
+    margin-bottom:14px;letter-spacing:-.01em;
+  }
+  .truth-card ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin:14px 0}
+  .truth-card li{font-size:14px;color:var(--ink-2);line-height:1.4;padding-left:20px;position:relative}
+  .truth-card li::before{
+    content:"";position:absolute;left:0;top:8px;
+    width:10px;height:10px;border-radius:2px;
+  }
+  .truth-card.them li::before{background:rgba(30,58,95,.3)}
+  .truth-card.us li::before{background:var(--red)}
+  .truth-card .price-line{
+    margin-top:16px;padding-top:14px;border-top:2px dashed var(--line);
+    display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;
+  }
+  .truth-card .price-line .l{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .truth-card .price-line .v{font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:800}
+  .truth-card.them .v{color:var(--navy)}
+  .truth-card.us .v{color:var(--red)}
+
+  /* ============================================================
+     CALCULATOR
+     ============================================================ */
+  .calc-wrap{
+    background:#fff;border:1px solid var(--line);
+    border-radius:12px;overflow:hidden;
+    box-shadow:var(--shadow-lg);
+  }
+  .calc-header-bar{
+    background:var(--ink);color:#fff;
+    padding:18px 28px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  }
+  .calc-header-bar .tag{
+    background:var(--red);color:#fff;
+    font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 10px;border-radius:4px;
+  }
+  .calc-header-bar h2{
+    font-size:18px;color:#fff;font-weight:900;text-transform:uppercase;
+    flex:1;min-width:200px;letter-spacing:-.01em;line-height:1.2;
+  }
+  .calc-header-bar .live{display:flex;align-items:center;gap:6px;font-size:11px;color:rgba(255,255,255,.6);font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+  .live-dot{width:8px;height:8px;border-radius:50%;background:#3ad17b;animation:pulse 2s ease-in-out infinite}
+
+  .calc-grid{display:grid;grid-template-columns:1fr}
+  @media(min-width:920px){.calc-grid{grid-template-columns:5fr 7fr}}
+
+  .calc-inputs{padding:32px;border-bottom:1px solid var(--line);background:var(--bg-2)}
+  @media(min-width:920px){.calc-inputs{border-bottom:none;border-right:1px solid var(--line)}}
+  .calc-inputs > p.intro{font-size:13px;color:var(--muted);margin-bottom:24px;line-height:1.5}
+
+  .field{margin-bottom:20px}
+  .field label{display:block;font-size:12px;font-weight:800;margin-bottom:8px;color:var(--ink);letter-spacing:.04em;text-transform:uppercase}
+  .field label .hint{font-weight:500;color:var(--muted);font-size:11px;text-transform:none;letter-spacing:0}
+  .field-row{display:flex;align-items:center;gap:10px}
+  .field input[type="number"]{
+    width:100%;padding:13px 14px;
+    border:2px solid var(--line);border-radius:6px;
+    background:#fff;font-family:inherit;font-size:16px;font-weight:700;color:var(--ink);
+    transition:border-color .15s ease;
+  }
+  .field input:focus{outline:none;border-color:var(--red)}
+  .field-suffix{font-family:'JetBrains Mono',monospace;color:var(--muted);font-size:13px;font-weight:600;flex-shrink:0}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#fff;padding:4px;border-radius:6px;border:2px solid var(--line)}
+  .seg button{
+    padding:10px 8px;border:none;background:transparent;
+    font-family:inherit;font-size:13px;font-weight:700;color:var(--muted);
+    border-radius:4px;cursor:pointer;transition:all .15s ease;
+  }
+  .seg button.active{background:var(--ink);color:#fff}
+
+  .price-edit{margin-top:24px;padding-top:20px;border-top:2px dashed var(--line)}
+  .price-edit summary{
+    cursor:pointer;font-size:12px;font-weight:800;color:var(--red);
+    letter-spacing:.04em;text-transform:uppercase;
+    list-style:none;display:flex;align-items:center;gap:8px;user-select:none;
+  }
+  .price-edit summary::after{content:"+";font-size:18px;line-height:1;font-weight:800}
+  .price-edit[open] summary::after{content:"−"}
+  .price-edit .price-fields{margin-top:16px;display:grid;gap:12px}
+  .price-edit .field{margin-bottom:0}
+
+  .calc-results{padding:32px;background:#fff}
+  .res-head{margin-bottom:20px}
+  .res-head .small{font-size:11px;color:var(--red);font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  .res-head h3{font-size:24px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+
+  .savings-card{
+    background:var(--ink);color:#fff;
+    border-radius:8px;padding:28px;margin-bottom:20px;
+    position:relative;overflow:hidden;
+  }
+  .savings-card::before{
+    content:"";position:absolute;top:0;right:0;width:60%;height:100%;
+    background:linear-gradient(135deg, transparent, rgba(210,43,43,.4));
+    pointer-events:none;
+  }
+  .savings-card .label-row{
+    display:flex;align-items:center;gap:8px;
+    font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--yellow);margin-bottom:8px;position:relative;
+  }
+  .savings-amount{
+    font-size:clamp(36px,6vw,52px);
+    line-height:1;font-weight:900;letter-spacing:-.02em;position:relative;
+  }
+  .savings-amount em{font-style:normal;color:var(--yellow)}
+  .savings-amount .sm{font-size:13px;color:rgba(255,255,255,.7);font-weight:600;font-family:'JetBrains Mono',monospace;display:block;margin-top:8px;letter-spacing:0}
+
+  .bars{margin-bottom:18px;background:var(--bg-2);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+  .bar-row{margin-bottom:14px}
+  .bar-row:last-child{margin-bottom:0}
+  .bar-row .bar-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;font-weight:700;gap:10px}
+  .bar-row .bar-head .name{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+  .bar-row .bar-head .name .dot{width:10px;height:10px;border-radius:2px;flex-shrink:0}
+  .bar-row.them .dot{background:var(--navy)}
+  .bar-row.us .dot{background:var(--red)}
+  .bar-row .bar-head .v{font-family:'JetBrains Mono',monospace;white-space:nowrap;font-weight:800}
+  .bar-track{height:10px;background:#fff;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+  .bar-fill{height:100%;border-radius:999px;transition:width .6s cubic-bezier(.16,1,.3,1)}
+  .bar-row.them .bar-fill{background:var(--navy)}
+  .bar-row.us .bar-fill{background:var(--red)}
+
+  .breakdown{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+  @media(max-width:520px){.breakdown{grid-template-columns:1fr}}
+  .bd-card{background:var(--bg-2);border:1px solid var(--line);border-radius:8px;padding:16px}
+  .bd-card.them{border-left:4px solid var(--navy)}
+  .bd-card.us{border-left:4px solid var(--red);background:var(--red-lt)}
+  .bd-card .ttl{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .bd-card.us .ttl{color:var(--red)}
+  .bd-card .total{font-size:22px;line-height:1;margin-bottom:10px;font-weight:900;color:var(--ink)}
+  .bd-list{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:12px}
+  .bd-list li{display:flex;justify-content:space-between;gap:8px;color:var(--ink-2)}
+  .bd-list li.zero{color:var(--good);opacity:.85}
+  .bd-list li .v{font-family:'JetBrains Mono',monospace;color:var(--ink);font-weight:700;white-space:nowrap}
+  .bd-list li.zero .v{color:var(--good)}
+
+  .extras{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+  .extra-card{background:var(--bg-2);border:1px solid var(--line);border-radius:8px;padding:14px}
+  .extra-card .lab{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .extra-card .val{font-size:22px;line-height:1.1;font-weight:900}
+  .extra-card .val em{font-style:normal;color:var(--red)}
+
+  .calc-cta{
+    background:var(--red);color:#fff;border-radius:8px;padding:24px;
+    box-shadow:var(--shadow-red);
+  }
+  .calc-cta h4{font-size:20px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:6px}
+  .calc-cta p{font-size:13px;opacity:.9;margin-bottom:16px;line-height:1.4}
+  .calc-cta-row{display:flex;flex-wrap:wrap;gap:8px}
+  .calc-cta input[type="tel"], .calc-cta input[type="text"]{
+    flex:1;min-width:140px;padding:13px 14px;border:none;border-radius:6px;
+    background:#fff;font-family:inherit;font-size:14px;font-weight:700;color:var(--ink);
+  }
+  .calc-cta input:focus{outline:3px solid rgba(255,255,255,.5)}
+  .calc-cta button{
+    padding:13px 22px;border:none;border-radius:6px;
+    background:var(--ink);color:#fff;
+    font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;
+    letter-spacing:.04em;text-transform:uppercase;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .calc-cta button:hover{transform:translateY(-1px);background:#000}
+  .calc-cta .agree{font-size:10px;opacity:.75;margin-top:10px;line-height:1.4}
+
+  /* ============================================================
+     GUARANTEE STAMP (penoblocki iconic)
+     ============================================================ */
+  .guarantee-section{
+    padding:64px 0;
+    background:linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 100%);
+  }
+  .guarantee-stamp{
+    background:#fff;border:3px dashed var(--yellow-dk);
+    border-radius:12px;padding:48px 32px;
+    max-width:780px;margin:0 auto;text-align:center;
+    position:relative;
+  }
+  .guarantee-stamp::before{
+    content:"ГАРАНТИЯ";
+    position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+    background:var(--yellow);color:var(--ink);
+    padding:6px 18px;font-size:13px;font-weight:900;
+    letter-spacing:.15em;border-radius:4px;
+  }
+  .guarantee-stamp h2{
+    font-size:clamp(24px, 3.2vw, 32px);
+    font-weight:900;text-transform:uppercase;letter-spacing:-.01em;
+    line-height:1.15;margin-bottom:20px;
+  }
+  .guarantee-stamp h2 .red{color:var(--red)}
+  .guarantee-math{
+    display:inline-flex;align-items:center;gap:24px;
+    margin:8px 0 20px;flex-wrap:wrap;justify-content:center;
+  }
+  .gm-piece{
+    background:var(--bg-2);border:2px solid var(--line);
+    border-radius:8px;padding:16px 24px;min-width:120px;
+  }
+  .gm-piece.us{background:var(--yellow-lt);border-color:var(--yellow)}
+  .gm-piece .num{font-size:48px;font-weight:900;line-height:1;color:var(--ink)}
+  .gm-piece.us .num{color:var(--red)}
+  .gm-piece .label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  .gm-arrow{
+    font-size:36px;font-weight:900;color:var(--red);
+  }
+  .guarantee-stamp p{font-size:14px;color:var(--ink-2);line-height:1.55;max-width:560px;margin:0 auto}
+
+  /* ============================================================
+     FAQ
+     ============================================================ */
+  .qf-list{max-width:780px;margin:0 auto}
+  .qf-item{
+    border:1px solid var(--line);border-radius:8px;
+    margin-bottom:10px;background:#fff;overflow:hidden;
+  }
+  .qf-item summary{
+    cursor:pointer;list-style:none;padding:18px 22px;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    font-size:15px;font-weight:700;line-height:1.3;user-select:none;
+    transition:background .15s ease;
+  }
+  .qf-item summary:hover{background:var(--bg-2)}
+  .qf-item summary::-webkit-details-marker{display:none}
+  .qf-item summary .plus{
+    color:var(--red);font-size:24px;font-weight:300;flex-shrink:0;
+    transition:transform .2s ease;width:28px;height:28px;
+    display:grid;place-items:center;
+    background:var(--red-lt);border-radius:50%;
+  }
+  .qf-item[open] summary .plus{transform:rotate(45deg)}
+  .qf-item .answer{padding:0 22px 18px;color:var(--ink-2);font-size:14px;line-height:1.6}
+
+  /* ============================================================
+     CONTACT
+     ============================================================ */
+  .contact-section{
+    background:var(--ink);color:#fff;padding:56px 0;
+    position:relative;overflow:hidden;
+  }
+  .contact-section::before{
+    content:"";position:absolute;
+    top:-50%;right:-10%;width:60%;height:200%;
+    background:radial-gradient(circle, rgba(210,43,43,.15), transparent 60%);
+    pointer-events:none;
+  }
+  .contact-grid{
+    display:grid;gap:32px;align-items:center;
+    grid-template-columns:1fr;position:relative;
+  }
+  @media(min-width:720px){.contact-grid{grid-template-columns:1.2fr 1fr}}
+  .contact-grid h2{
+    font-size:clamp(28px,4vw,40px);font-weight:900;
+    text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;
+    margin-bottom:14px;
+  }
+  .contact-grid h2 .red{color:var(--red)}
+  .contact-grid h2 .yellow{color:var(--yellow)}
+  .contact-grid p{color:rgba(255,255,255,.7);font-size:15px;line-height:1.6;margin-bottom:24px;max-width:480px}
+  .contact-info{display:flex;flex-direction:column;gap:18px}
+  .contact-block{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:10px;padding:20px 22px;
+    display:flex;align-items:center;gap:16px;
+    transition:all .15s ease;text-decoration:none;color:#fff;
+  }
+  .contact-block:hover{border-color:var(--red);transform:translateY(-2px)}
+  .contact-block-icon{
+    width:44px;height:44px;border-radius:8px;
+    background:var(--red);color:#fff;
+    display:grid;place-items:center;font-size:20px;flex-shrink:0;
+  }
+  .contact-block-content{display:flex;flex-direction:column;flex:1;min-width:0}
+  .contact-block-label{font-size:11px;color:rgba(255,255,255,.6);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+  .contact-block-value{font-size:18px;font-weight:800;letter-spacing:-.01em;line-height:1.2;word-break:break-word}
+
+  .wa-btn{background:#25d366}
+  .wa-btn:hover{background:#1ea854}
+
+  /* ============================================================
+     FOOTER
+     ============================================================ */
+  footer{
+    background:#0a0a0a;color:rgba(255,255,255,.5);
+    padding:24px 0;font-size:12px;text-align:center;
+  }
+  footer .container{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+  /* ============================================================
+     MANAGER VIEW (uses same red palette now)
+     ============================================================ */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:var(--ink);
+    color:#fff;border-bottom:3px solid var(--red);
+  }
+  .topbar-row{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:14px}
+  .brand-mark{
+    width:32px;height:32px;border-radius:6px;
+    background:var(--red);
+    display:grid;place-items:center;color:#fff;
+    font-size:16px;font-weight:900;line-height:1;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.1}
+  .brand-text .top{font-size:14px;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+  .brand-text .bot{font-size:10px;color:rgba(255,255,255,.5);letter-spacing:.06em;text-transform:uppercase;margin-top:2px;font-weight:600}
+
+  .topbar-controls{display:flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace}
+  .timer{
+    font-size:14px;font-weight:800;color:#fff;
+    background:rgba(255,255,255,.06);padding:6px 12px;border-radius:6px;
+    min-width:78px;text-align:center;border:1px solid rgba(255,255,255,.08);
+  }
+  .timer.live{color:var(--yellow);border-color:rgba(244,192,36,.3)}
+  .timer-btn, .lock-btn{
+    background:rgba(255,255,255,.06);color:#fff;
+    border:1px solid rgba(255,255,255,.08);
+    width:32px;height:32px;border-radius:6px;cursor:pointer;
+    display:grid;place-items:center;transition:background .15s ease;
+  }
+  .timer-btn:hover, .lock-btn:hover{background:rgba(255,255,255,.12)}
+  .timer-btn svg, .lock-btn svg{width:13px;height:13px}
+
+  .m-hero{padding:36px 0 8px}
+  .m-hero-tag{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border-radius:4px;
+    background:var(--red);color:#fff;
+    font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    margin-bottom:16px;
+  }
+  .m-hero-tag .dot{width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 2s ease-in-out infinite}
+  .m-hero h1{font-size:clamp(28px,5vw,42px);font-weight:900;letter-spacing:-.02em;text-transform:uppercase;margin-bottom:8px;line-height:1.05}
+  .m-hero h1 .red{color:var(--red)}
+  .m-hero p.sub{font-size:15px;color:var(--ink-2);max-width:680px;line-height:1.5}
+
+  .m-sec{padding:24px 0}
+  .m-sec-head{margin-bottom:18px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .m-sec-num{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    color:var(--red);letter-spacing:.15em;text-transform:uppercase;
+    display:flex;align-items:center;gap:8px;
+  }
+  .m-sec-num::before{content:"";width:24px;height:2px;background:var(--red)}
+  .m-sec-title{font-size:clamp(22px,3vw,28px);font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+  .m-sec-title .red{color:var(--red)}
+  .m-sec-help{font-size:13px;color:var(--muted);margin-left:auto}
+
+  .script-wrap{
+    background:#fff;border:1px solid var(--line);
+    border-radius:8px;overflow:hidden;box-shadow:var(--shadow-md);
+  }
+  .script-bar{
+    background:var(--ink);color:#fff;
+    padding:16px 22px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  }
+  .script-bar .tag{
+    background:var(--red);color:#fff;
+    padding:4px 10px;border-radius:4px;font-size:10px;font-weight:800;
+    letter-spacing:.08em;text-transform:uppercase;
+  }
+  .script-bar .name{font-weight:800;font-size:14px;flex:1;min-width:200px}
+  .script-bar .meta{font-size:11px;color:rgba(255,255,255,.55);font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+
+  .step{padding:22px;border-bottom:1px solid var(--line);display:grid;gap:14px;grid-template-columns:auto 1fr}
+  .step:last-child{border-bottom:none}
+  .step-num{
+    width:38px;height:38px;border-radius:50%;
+    background:var(--bg-2);color:var(--ink);
+    display:grid;place-items:center;
+    font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:800;
+    flex-shrink:0;border:2px solid var(--line);
+  }
+  .step.done .step-num{background:var(--good);color:#fff;border-color:var(--good)}
+  .step-body{min-width:0}
+  .step-kind{
+    font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;margin-bottom:6px;
+  }
+  .step-kind.say{color:var(--red)}
+  .step-kind.ask{color:var(--navy)}
+  .step-kind.do{color:var(--good)}
+  .step h4{font-weight:800;font-size:15px;margin-bottom:10px;line-height:1.3;text-transform:uppercase;letter-spacing:-.01em}
+  .step .quote{
+    background:var(--bg-2);
+    border-left:4px solid var(--red);
+    padding:16px 18px;border-radius:0 8px 8px 0;
+    font-size:16px;line-height:1.55;color:var(--ink);font-weight:500;
+    position:relative;
+  }
+  .step .quote .copy-btn{
+    position:absolute;top:8px;right:8px;
+    background:#fff;border:1px solid var(--line);
+    padding:5px 10px;border-radius:4px;cursor:pointer;
+    font-family:inherit;font-size:10px;font-weight:800;
+    color:var(--muted);letter-spacing:.06em;text-transform:uppercase;
+    transition:all .15s ease;
+  }
+  .step .quote .copy-btn:hover{background:var(--red);color:#fff;border-color:var(--red)}
+  .step .quote .copy-btn.copied{background:var(--good);color:#fff;border-color:var(--good)}
+  .step .why{
+    margin-top:12px;font-size:13px;color:var(--muted);
+    display:flex;gap:8px;align-items:flex-start;line-height:1.5;
+  }
+  .step .why::before{content:"💡";flex-shrink:0;font-size:14px}
+  .step-actions{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+  .mini-btn{
+    background:#fff;border:1px solid var(--line);
+    padding:8px 14px;border-radius:6px;cursor:pointer;
+    font-family:inherit;font-size:12px;font-weight:700;color:var(--ink-2);
+    transition:all .15s ease;
+  }
+  .mini-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .mini-btn.good{color:var(--good);border-color:var(--good)}
+  .mini-btn.good:hover{background:var(--good);color:#fff}
+
+  .grid-2{display:grid;gap:20px;grid-template-columns:1fr;margin-top:24px}
+  @media(min-width:1024px){.grid-2{grid-template-columns:7fr 5fr;align-items:start}}
+
+  .obj-wrap{
+    background:#fff;border:1px solid var(--line);
+    border-radius:8px;overflow:hidden;
+    position:sticky;top:80px;
+  }
+  .obj-head{
+    padding:16px 22px;border-bottom:1px solid var(--line);
+    background:var(--bg-2);display:flex;align-items:center;gap:10px;
+  }
+  .obj-head h3{font-size:16px;font-weight:900;text-transform:uppercase;flex:1;letter-spacing:-.01em}
+  .obj-head .badge{
+    background:var(--red);color:#fff;
+    padding:3px 10px;border-radius:4px;font-size:10px;font-weight:800;
+    letter-spacing:.06em;text-transform:uppercase;
+  }
+  .obj-search{padding:12px 16px;border-bottom:1px solid var(--line)}
+  .obj-search input{
+    width:100%;padding:10px 14px;
+    border:2px solid var(--line);border-radius:6px;
+    background:#fff;font-family:inherit;font-size:13px;color:var(--ink);
+  }
+  .obj-search input:focus{outline:none;border-color:var(--red)}
+  .obj-list{max-height:560px;overflow-y:auto}
+  .obj-item{border-bottom:1px solid var(--line)}
+  .obj-item:last-child{border-bottom:none}
+  .obj-item summary{
+    cursor:pointer;list-style:none;padding:14px 18px;
+    display:flex;align-items:center;gap:8px;user-select:none;
+    transition:background .15s ease;
+  }
+  .obj-item summary:hover{background:var(--bg-2)}
+  .obj-item summary::-webkit-details-marker{display:none}
+  .obj-item summary .obj-q{flex:1;font-size:13px;font-weight:700;line-height:1.3}
+  .obj-item summary .obj-tag{
+    font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    padding:3px 7px;border-radius:3px;flex-shrink:0;
+  }
+  .obj-tag.price{background:var(--red-lt);color:var(--red)}
+  .obj-tag.fear{background:rgba(184,128,11,.15);color:var(--warning)}
+  .obj-tag.compare{background:rgba(30,58,95,.12);color:var(--navy)}
+  .obj-tag.delay{background:rgba(122,113,106,.15);color:var(--muted)}
+  .obj-item summary .arrow{transition:transform .2s ease;font-size:18px;color:var(--muted);width:18px;text-align:center;font-weight:300}
+  .obj-item[open] summary .arrow{transform:rotate(45deg)}
+  .obj-answer{padding:0 18px 16px}
+  .obj-answer .quote{
+    background:var(--bg-2);
+    border-left:4px solid var(--red);
+    padding:12px 14px;border-radius:0 6px 6px 0;
+    font-size:14px;line-height:1.5;color:var(--ink);
+    margin-bottom:10px;position:relative;
+  }
+  .obj-answer .quote .copy-btn{
+    position:absolute;top:5px;right:5px;
+    background:#fff;border:1px solid var(--line);
+    padding:3px 7px;border-radius:4px;cursor:pointer;
+    font-family:inherit;font-size:9px;font-weight:800;
+    color:var(--muted);letter-spacing:.06em;text-transform:uppercase;
+  }
+  .obj-answer .quote .copy-btn:hover{background:var(--red);color:#fff}
+  .obj-answer .quote .copy-btn.copied{background:var(--good);color:#fff}
+  .obj-answer .tip{font-size:12px;color:var(--muted);line-height:1.5;display:flex;gap:6px}
+  .obj-answer .tip::before{content:"→";color:var(--red);flex-shrink:0;font-weight:800}
+
+  .mini-calc{
+    background:#fff;border:1px solid var(--line);
+    border-radius:8px;overflow:hidden;box-shadow:var(--shadow-md);
+  }
+  .mc-head{
+    padding:14px 20px;background:var(--bg-2);border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:10px;
+  }
+  .mc-head h3{font-size:16px;font-weight:900;text-transform:uppercase;flex:1;letter-spacing:-.01em}
+  .mc-body{padding:20px}
+  .mc-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+  .mc-field{display:flex;flex-direction:column;gap:5px}
+  .mc-field label{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .mc-field input, .mc-field select{
+    padding:10px 12px;border:2px solid var(--line);border-radius:6px;
+    background:#fff;font-family:inherit;font-size:14px;font-weight:700;color:var(--ink);
+  }
+  .mc-field input:focus, .mc-field select:focus{outline:none;border-color:var(--red)}
+  .mc-result{
+    margin-top:16px;padding:16px;
+    background:var(--ink);color:#fff;border-radius:8px;
+    position:relative;overflow:hidden;
+  }
+  .mc-result::before{
+    content:"";position:absolute;top:0;right:0;width:60%;height:100%;
+    background:linear-gradient(135deg, transparent, rgba(210,43,43,.4));
+    pointer-events:none;
+  }
+  .mc-result-row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;font-size:13px;position:relative;gap:8px}
+  .mc-result-row.them .v{color:rgba(255,255,255,.6);text-decoration:line-through;font-family:'JetBrains Mono',monospace}
+  .mc-result-row.us .v{color:#fff;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:15px}
+  .mc-result-row.savings{margin-top:8px;padding-top:12px;border-top:1px solid rgba(255,255,255,.15)}
+  .mc-result-row.savings .l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);font-weight:800}
+  .mc-result-row.savings .v{font-size:24px;color:#fff;line-height:1;font-weight:900}
+  .mc-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+  .mc-btn{
+    padding:12px;border:none;border-radius:6px;
+    font-family:inherit;font-weight:800;font-size:12px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    letter-spacing:.04em;text-transform:uppercase;
+    transition:all .15s ease;
+  }
+  .mc-btn.primary{background:var(--red);color:#fff}
+  .mc-btn.primary:hover{background:var(--red-dk)}
+  .mc-btn.secondary{background:var(--bg-2);color:var(--ink);border:2px solid var(--line)}
+  .mc-btn.secondary:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .toolkit{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:20px}
+  .tk-head{padding:14px 20px;background:var(--bg-2);border-bottom:1px solid var(--line)}
+  .tk-head h3{font-size:16px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+  .tk-tabs{display:flex;gap:0;border-bottom:1px solid var(--line);overflow-x:auto}
+  .tk-tab{
+    padding:12px 16px;background:transparent;border:none;
+    font-family:inherit;font-size:12px;font-weight:800;color:var(--muted);
+    cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;
+    letter-spacing:.04em;text-transform:uppercase;
+    transition:all .15s ease;
+  }
+  .tk-tab.active{color:var(--ink);border-bottom-color:var(--red)}
+  .tk-tab:hover{color:var(--ink)}
+  .tk-content{padding:20px}
+  .tk-pane{display:none}
+  .tk-pane.active{display:block}
+  .tk-input-row{display:grid;gap:8px;grid-template-columns:1fr;margin-bottom:10px}
+  @media(min-width:520px){.tk-input-row{grid-template-columns:1fr 1fr}}
+  .tk-input{
+    padding:10px 12px;border:2px solid var(--line);border-radius:6px;
+    background:#fff;font-family:inherit;font-size:13px;color:var(--ink);
+  }
+  .tk-input:focus{outline:none;border-color:var(--red)}
+  .tk-output{
+    background:var(--bg-2);border:1px solid var(--line);
+    border-radius:6px;padding:12px;
+    font-family:'JetBrains Mono',monospace;font-size:12px;
+    line-height:1.6;white-space:pre-wrap;word-break:break-word;
+    color:var(--ink-2);min-height:80px;margin-bottom:10px;
+  }
+  .tk-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+  .cheat{display:grid;gap:8px;grid-template-columns:1fr}
+  @media(min-width:520px){.cheat{grid-template-columns:1fr 1fr}}
+  .cheat-card{background:var(--bg-2);border:1px solid var(--line);border-radius:6px;padding:10px}
+  .cheat-card .l{font-size:10px;color:var(--muted);font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+  .cheat-card .v{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--ink);line-height:1.3}
+  .cheat-card .v em{color:var(--red);font-style:normal;font-weight:800}
+
+  .checklist{display:flex;flex-direction:column;gap:6px}
+  .check-item{
+    display:flex;align-items:center;gap:10px;
+    padding:10px 12px;background:var(--bg-2);
+    border:1px solid var(--line);border-radius:6px;
+    cursor:pointer;transition:all .15s ease;
+  }
+  .check-item:hover{border-color:var(--red)}
+  .check-item.done{background:rgba(45,106,62,.06);border-color:var(--good)}
+  .check-box{
+    width:20px;height:20px;border:2px solid var(--line);border-radius:4px;
+    display:grid;place-items:center;flex-shrink:0;transition:all .15s ease;
+  }
+  .check-item.done .check-box{background:var(--good);border-color:var(--good)}
+  .check-item.done .check-box::after{content:"✓";color:#fff;font-size:13px;font-weight:800}
+  .check-text{font-size:13px;font-weight:700;flex:1;line-height:1.3}
+  .check-item.done .check-text{color:var(--muted);text-decoration:line-through}
+  .check-help{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.3;font-weight:500}
+
+  .fab{
+    position:fixed;bottom:20px;right:20px;z-index:50;
+    background:var(--red);color:#fff;
+    width:56px;height:56px;border-radius:50%;
+    display:grid;place-items:center;
+    box-shadow:0 12px 32px rgba(210,43,43,.4);
+    cursor:pointer;border:none;transition:transform .15s ease;
+  }
+  .fab:hover{transform:scale(1.05)}
+  .fab svg{width:24px;height:24px}
+  @media(min-width:1024px){.fab{display:none}}
+  .drawer-bg{
+    position:fixed;inset:0;background:rgba(0,0,0,.5);
+    backdrop-filter:blur(4px);opacity:0;pointer-events:none;
+    transition:opacity .3s ease;z-index:80;
+  }
+  .drawer-bg.open{opacity:1;pointer-events:auto}
+  .drawer{
+    position:fixed;bottom:0;left:0;right:0;
+    background:#fff;border-radius:16px 16px 0 0;
+    max-height:85vh;overflow-y:auto;
+    transform:translateY(100%);transition:transform .35s cubic-bezier(.16,1,.3,1);
+    z-index:90;box-shadow:0 -12px 32px rgba(0,0,0,.2);
+  }
+  .drawer.open{transform:translateY(0)}
+  .drawer-handle{width:40px;height:4px;background:var(--line);border-radius:999px;margin:10px auto}
+  @media(min-width:1024px){.drawer{display:none}}
+
+  .m-footer{padding:24px 0;border-top:1px solid var(--line);margin-top:48px;font-size:12px;color:var(--muted);text-align:center}
+
+  /* ============================================================
+     LOCK MODAL
+     ============================================================ */
+  .lock-overlay{
+    position:fixed;inset:0;z-index:200;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    display:none;align-items:center;justify-content:center;
+    padding:20px;
+  }
+  .lock-overlay.show{display:flex}
+  .lock-card{
+    background:#fff;border-radius:12px;padding:36px 32px;
+    max-width:400px;width:100%;
+    box-shadow:0 24px 64px rgba(0,0,0,.4);
+    text-align:center;border-top:4px solid var(--red);
+    animation:lockIn .3s cubic-bezier(.16,1,.3,1);
+  }
+  @keyframes lockIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  .lock-icon{
+    width:60px;height:60px;border-radius:12px;
+    background:var(--red);display:grid;place-items:center;
+    margin:0 auto 18px;color:#fff;
+  }
+  .lock-card h3{font-size:24px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:6px}
+  .lock-card p{font-size:13px;color:var(--muted);margin-bottom:20px;line-height:1.5}
+  .lock-input{
+    width:100%;padding:16px 18px;
+    border:2px solid var(--line);border-radius:8px;
+    background:var(--bg-2);font-family:'JetBrains Mono',monospace;
+    font-size:20px;font-weight:800;color:var(--ink);text-align:center;
+    letter-spacing:.25em;
+  }
+  .lock-input:focus{outline:none;border-color:var(--red);background:#fff}
+  .lock-input.shake{animation:shake .4s ease-in-out;border-color:var(--bad)}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+  .lock-actions{display:flex;gap:8px;margin-top:14px}
+  .lock-actions button{flex:1;padding:13px;border:none;border-radius:6px;font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;letter-spacing:.04em;text-transform:uppercase;transition:all .15s ease}
+  .lock-actions .lock-cancel{background:var(--bg-2);color:var(--ink-2);border:2px solid var(--line)}
+  .lock-actions .lock-cancel:hover{background:var(--line)}
+  .lock-actions .lock-go{background:var(--red);color:#fff}
+  .lock-actions .lock-go:hover{background:var(--red-dk)}
+  .lock-error{font-size:12px;color:var(--bad);margin-top:8px;min-height:16px;font-weight:700}
+
+  .toast{
+    position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120%);
+    background:var(--ink);color:#fff;padding:14px 20px;border-radius:8px;
+    font-size:14px;font-weight:700;box-shadow:0 12px 36px rgba(0,0,0,.3);
+    transition:transform .35s cubic-bezier(.16,1,.3,1);z-index:300;max-width:90vw;
+    border-left:4px solid var(--red);
+  }
+  .toast.show{transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body data-mode="client">
+
+<!-- ============================================================
+     CLIENT VIEW
+     ============================================================ -->
+<div id="view-client">
+
+<div class="top-strip">
+  <div class="container top-strip-row">
+    <div class="schedule">Режим работы: <strong>Пн–Сб 9:00–18:00 · Вс 10:00–17:00</strong></div>
+    <a class="top-phone" href="tel:+77477774434">8 747 777-44-34</a>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="logo" id="logo-trigger">
+      <div class="logo-mark">П</div>
+      <div class="logo-text">
+        <span class="top">Полистиролбетон</span>
+        <span class="bot">завод · Алматы</span>
+      </div>
+    </a>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:+77477774434">
+        <span class="label">Звонок бесплатный</span>
+        8 747 777-44-34
+      </a>
+      <a class="btn-cta" href="#calc">Калькулятор</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-eyebrow">Завод полистиролбетона с 2012 года</span>
+      <h1>Газоблок дешевле?<br><span class="red">Посчитайте</span> <span class="accent-line">сами.</span></h1>
+      <p class="lead">Куб газоблока — да, дешевле. Но стена это не только блок: ещё утеплитель, пароизоляция, штукатурка с сеткой. Введите параметры дома и увидите честную цену готовой стены под ключ.</p>
+      <div class="hero-actions">
+        <a class="btn-cta" href="#calc">Открыть калькулятор</a>
+        <a class="btn-outline" href="https://wa.me/77477774434" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>13+ лет</strong>работаем с 2012</div>
+        <div><strong>1500+</strong>домов в год</div>
+        <div><strong>1→3</strong>гарантия завода</div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- Stylized SVG of stacked polystyrene concrete blocks -->
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="blockGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fafafa"/>
+            <stop offset="100%" stop-color="#d4d0c8"/>
+          </linearGradient>
+          <linearGradient id="blockShadow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9a958a"/>
+            <stop offset="100%" stop-color="#7a7568"/>
+          </linearGradient>
+          <pattern id="dots" patternUnits="userSpaceOnUse" width="8" height="8">
+            <circle cx="2" cy="2" r="1.2" fill="#a8a298" opacity=".5"/>
+            <circle cx="6" cy="6" r="1" fill="#a8a298" opacity=".4"/>
+          </pattern>
+        </defs>
+
+        <!-- Bottom row -->
+        <g>
+          <!-- back left -->
+          <path d="M 30,260 L 130,300 L 130,360 L 30,320 Z" fill="url(#blockShadow)"/>
+          <path d="M 30,260 L 110,230 L 210,270 L 130,300 Z" fill="url(#blockGrad)"/>
+          <path d="M 130,300 L 210,270 L 210,330 L 130,360 Z" fill="url(#blockShadow)" opacity=".7"/>
+          <rect x="30" y="260" width="100" height="100" fill="url(#dots)" opacity=".3" transform="skewY(20)"/>
+
+          <!-- front right -->
+          <path d="M 180,290 L 280,330 L 280,390 L 180,350 Z" fill="url(#blockShadow)"/>
+          <path d="M 180,290 L 260,260 L 360,300 L 280,330 Z" fill="url(#blockGrad)"/>
+          <path d="M 280,330 L 360,300 L 360,360 L 280,390 Z" fill="url(#blockShadow)" opacity=".7"/>
+        </g>
+
+        <!-- Middle row -->
+        <g>
+          <path d="M 80,180 L 180,220 L 180,280 L 80,240 Z" fill="url(#blockShadow)"/>
+          <path d="M 80,180 L 160,150 L 260,190 L 180,220 Z" fill="url(#blockGrad)"/>
+          <path d="M 180,220 L 260,190 L 260,250 L 180,280 Z" fill="url(#blockShadow)" opacity=".7"/>
+
+          <path d="M 230,210 L 330,250 L 330,310 L 230,270 Z" fill="url(#blockShadow)"/>
+          <path d="M 230,210 L 310,180 L 410,220 L 330,250 Z" fill="url(#blockGrad)"/>
+          <path d="M 330,250 L 410,220 L 410,280 L 330,310 Z" fill="url(#blockShadow)" opacity=".7"/>
+        </g>
+
+        <!-- Top row -->
+        <g>
+          <path d="M 130,100 L 230,140 L 230,200 L 130,160 Z" fill="url(#blockShadow)"/>
+          <path d="M 130,100 L 210,70 L 310,110 L 230,140 Z" fill="url(#blockGrad)"/>
+          <path d="M 230,140 L 310,110 L 310,170 L 230,200 Z" fill="url(#blockShadow)" opacity=".7"/>
+        </g>
+
+        <!-- Polystyrene granule dots scattered on block faces -->
+        <g opacity=".35">
+          <circle cx="170" cy="105" r="3" fill="#fff"/>
+          <circle cx="195" cy="120" r="2.5" fill="#fff"/>
+          <circle cx="225" cy="115" r="2" fill="#fff"/>
+          <circle cx="250" cy="125" r="3" fill="#fff"/>
+          <circle cx="280" cy="135" r="2.5" fill="#fff"/>
+          <circle cx="120" cy="200" r="2.5" fill="#fff"/>
+          <circle cx="155" cy="215" r="3" fill="#fff"/>
+          <circle cx="190" cy="225" r="2" fill="#fff"/>
+          <circle cx="220" cy="200" r="2.5" fill="#fff"/>
+          <circle cx="255" cy="220" r="3" fill="#fff"/>
+          <circle cx="290" cy="225" r="2" fill="#fff"/>
+          <circle cx="325" cy="240" r="2.5" fill="#fff"/>
+          <circle cx="70" cy="290" r="3" fill="#fff"/>
+          <circle cx="100" cy="305" r="2" fill="#fff"/>
+          <circle cx="225" cy="325" r="2.5" fill="#fff"/>
+          <circle cx="260" cy="335" r="3" fill="#fff"/>
+        </g>
+      </svg>
+
+      <div class="hero-badge">
+        <span class="big">1→3</span>
+        Гарантия завода: треснул блок — даём 3
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="sec alt">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-num">01 · преимущества</div>
+      <h2 class="sec-title">Почему <span class="red">полистиролбетон</span></h2>
+      <p class="sec-sub">Не маркетинг — физика и опыт владельцев. Эти три причины объясняют, почему за 13 лет работы завода переход с газоблока на полистиролбетон в Алматы стал массовым.</p>
+    </div>
+
+    <div class="adv-grid">
+      <div class="adv-card">
+        <span class="adv-num">01</span>
+        <div class="adv-icon">🛡️</div>
+        <h3>Прочность</h3>
+        <p>Блок выдерживает наезд КАМАЗа и удар кувалдой. Сейсмоустойчивый материал — спокойно держит 2 этажа с правильным армопоясом.</p>
+      </div>
+      <div class="adv-card">
+        <span class="adv-num">02</span>
+        <div class="adv-icon">🔥</div>
+        <h3>Тепло</h3>
+        <p>Теплопроводность 0.07 — в 2 раза теплее газоблока. Дома не нуждаются в утеплителе. Зимой счета за отопление в 2–2.5 раза ниже.</p>
+      </div>
+      <div class="adv-card">
+        <span class="adv-num">03</span>
+        <div class="adv-icon">✓</div>
+        <h3>Гарантия</h3>
+        <p>Если хоть один блок треснет — даём 3 взамен. С 2012 года, 1500+ домов в год, СТ РК и ГОСТ. Класс пожарной опасности — НГ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUTH CARDS + CALCULATOR -->
+<section class="sec" id="calc">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-num">02 · честный расчёт</div>
+      <h2 class="sec-title">Сравним <span class="red">стену под ключ</span></h2>
+      <p class="sec-sub">Покупают-то блок, а живут — в стене. Стена газоблока — это «пирог» из 5 материалов. У полистиролбетона — один материал. Посчитайте разницу для своего дома.</p>
+    </div>
+
+    <div class="truth-row">
+      <div class="truth-card them">
+        <div class="label">→ газоблок</div>
+        <h3>Стена-«пирог»</h3>
+        <ul>
+          <li>Блок D500</li>
+          <li>+ утеплитель 100 мм минвата</li>
+          <li>+ пароизоляция и ветрозащита</li>
+          <li>+ штукатурка 15–20 мм с сеткой</li>
+        </ul>
+        <div class="price-line">
+          <span class="l">за м² готовой стены</span>
+          <span class="v" data-them-price>≈ 24 900 ₸</span>
+        </div>
+      </div>
+      <div class="truth-card us">
+        <div class="label">→ полистиролбетон</div>
+        <h3>Один материал</h3>
+        <ul>
+          <li>Блок D400 (теплее в 2 раза)</li>
+          <li>Утеплитель не нужен</li>
+          <li>Пароизоляция не нужна</li>
+          <li>Тонкая штукатурка 8–10 мм</li>
+        </ul>
+        <div class="price-line">
+          <span class="l">за м² готовой стены</span>
+          <span class="v" data-us-price>≈ 17 700 ₸</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-wrap">
+      <div class="calc-header-bar">
+        <span class="tag">калькулятор</span>
+        <h2>Готовая стена под ключ — ваша честная цифра</h2>
+        <span class="live"><span class="live-dot"></span>пересчёт live</span>
+      </div>
+
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <p class="intro">Заполните то, что знаете — остальное посчитаем по средним. Все цены за единицу — в раскрывашке внизу, можно менять под свой объект.</p>
+
+          <div class="field">
+            <label>Площадь дома, м² <span class="hint">(по полу)</span></label>
+            <div class="field-row"><input type="number" id="i-area" min="20" max="2000" value="120" step="10"><span class="field-suffix">м²</span></div>
+          </div>
+          <div class="field">
+            <label>Высота этажа, м</label>
+            <div class="field-row"><input type="number" id="i-height" min="2.5" max="6" value="2.8" step="0.1"><span class="field-suffix">м</span></div>
+          </div>
+          <div class="field">
+            <label>Этажность</label>
+            <div class="seg" id="seg-floors">
+              <button data-v="1" class="active">1 этаж</button>
+              <button data-v="1.5">1.5 этажа</button>
+              <button data-v="2">2 этажа</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>Толщина стены</label>
+            <div class="seg" id="seg-thick">
+              <button data-v="300">300 мм</button>
+              <button data-v="400" class="active">400 мм</button>
+              <button data-v="500">500 мм</button>
+            </div>
+          </div>
+
+          <details class="price-edit">
+            <summary>Цены за единицу — изменить</summary>
+            <div class="price-fields">
+              <div class="field"><label>Полистиролбетон D400, ₸/м³</label><div class="field-row"><input type="number" id="p-poly" value="35000" step="500"><span class="field-suffix">₸</span></div></div>
+              <div class="field"><label>Газоблок D500, ₸/м³</label><div class="field-row"><input type="number" id="p-gas" value="28000" step="500"><span class="field-suffix">₸</span></div></div>
+              <div class="field"><label>Минвата 100 мм, ₸/м²</label><div class="field-row"><input type="number" id="p-insul" value="7000" step="500"><span class="field-suffix">₸</span></div></div>
+              <div class="field"><label>Штукатурка, ₸/м² за 10 мм</label><div class="field-row"><input type="number" id="p-plaster" value="2200" step="100"><span class="field-suffix">₸</span></div></div>
+            </div>
+          </details>
+        </div>
+
+        <div class="calc-results">
+          <div class="res-head">
+            <div class="small">— ваш результат —</div>
+            <h3>Готовая стена под ключ</h3>
+          </div>
+
+          <div class="savings-card">
+            <div class="label-row"><span>━━</span><span>экономия с полистиролбетоном</span></div>
+            <div class="savings-amount">
+              <em id="r-savings">— ₸</em>
+              <span class="sm" id="r-savings-pct">это около —% от стоимости стен</span>
+            </div>
+          </div>
+
+          <div class="bars">
+            <div class="bar-row them">
+              <div class="bar-head"><span class="name"><span class="dot"></span>Газоблок (со всеми слоями)</span><span class="v" id="r-them-total">— ₸</span></div>
+              <div class="bar-track"><div class="bar-fill" id="r-them-bar" style="width:0%"></div></div>
+            </div>
+            <div class="bar-row us">
+              <div class="bar-head"><span class="name"><span class="dot"></span>Полистиролбетон</span><span class="v" id="r-us-total">— ₸</span></div>
+              <div class="bar-track"><div class="bar-fill" id="r-us-bar" style="width:0%"></div></div>
+            </div>
+          </div>
+
+          <div class="breakdown">
+            <div class="bd-card them">
+              <div class="ttl">Газоблок</div>
+              <div class="total" id="r-them-sum">— ₸</div>
+              <ul class="bd-list">
+                <li><span>Блок</span><span class="v" id="r-them-block">—</span></li>
+                <li><span>Клей</span><span class="v" id="r-them-glue">—</span></li>
+                <li><span>Утеплитель</span><span class="v" id="r-them-insul">—</span></li>
+                <li><span>Пароизоляция</span><span class="v" id="r-them-vapor">—</span></li>
+                <li><span>Штукатурка</span><span class="v" id="r-them-plaster">—</span></li>
+              </ul>
+            </div>
+            <div class="bd-card us">
+              <div class="ttl">Полистиролбетон</div>
+              <div class="total" id="r-us-sum">— ₸</div>
+              <ul class="bd-list">
+                <li><span>Блок</span><span class="v" id="r-us-block">—</span></li>
+                <li><span>Клей</span><span class="v" id="r-us-glue">—</span></li>
+                <li class="zero"><span>Утеплитель</span><span class="v">не нужен</span></li>
+                <li class="zero"><span>Пароизоляция</span><span class="v">не нужна</span></li>
+                <li><span>Штукатурка</span><span class="v" id="r-us-plaster">—</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="extras">
+            <div class="extra-card"><div class="lab">Площадь стен</div><div class="val"><em id="r-walls">—</em> м²</div></div>
+            <div class="extra-card"><div class="lab">Объём блоков</div><div class="val"><em id="r-volume">—</em> м³</div></div>
+          </div>
+
+          <div class="calc-cta">
+            <h4>Прислать расчёт в WhatsApp</h4>
+            <p>Менеджер свяжется в течение часа, бесплатно привезёт образец на стройку.</p>
+            <div class="calc-cta-row">
+              <input type="text" id="lead-name" placeholder="Имя">
+              <input type="tel" id="lead-phone" placeholder="+7 ___ ___ __ __">
+              <button id="lead-submit" type="button">Получить расчёт</button>
+            </div>
+            <div class="agree">Нажимая кнопку, вы соглашаетесь с обработкой данных.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE STAMP (penoblocki signature) -->
+<section class="guarantee-section">
+  <div class="container">
+    <div class="guarantee-stamp">
+      <h2>Принесите <span class="red">1 наш треснутый блок</span><br>и мы дадим взамен <span class="red">3 блока</span></h2>
+      <div class="guarantee-math">
+        <div class="gm-piece">
+          <div class="num">1</div>
+          <div class="label">треснутый блок</div>
+        </div>
+        <div class="gm-arrow">→</div>
+        <div class="gm-piece us">
+          <div class="num">3</div>
+          <div class="label">новых от завода</div>
+        </div>
+      </div>
+      <p>Без бюрократии и экспертиз. Гарантия действует с 2012 года — это даёт нам право быть уверенными в каждом блоке. Производство по СТ РК и ГОСТ Р 51263, виброформовка с пропаркой.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec alt">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-num">03 · вопросы</div>
+      <h2 class="sec-title">Что обычно <span class="red">спрашивают</span></h2>
+    </div>
+    <div class="qf-list">
+      <details class="qf-item">
+        <summary>А полистиролбетон не горит?<span class="plus">+</span></summary>
+        <div class="answer">Нет. Класс пожарной опасности — НГ (негорючий). Полистирольные гранулы изолированы цементной матрицей и не имеют доступа к кислороду. Это тот же класс, что у газоблока и обычного бетона.</div>
+      </details>
+      <details class="qf-item">
+        <summary>Прочности хватит на двухэтажный дом?<span class="plus">+</span></summary>
+        <div class="answer">Да. Полистиролбетон D500–D600 уверенно держит несущие нагрузки двухэтажного дома при правильно армированном поясе. Стандартная практика по всему Казахстану. На 3 этажа применяется каркасная схема с заполнением.</div>
+      </details>
+      <details class="qf-item">
+        <summary>Можно ли вешать тяжёлую мебель?<span class="plus">+</span></summary>
+        <div class="answer">Да, на анкерные дюбели. На один шуруп держит до 40 кг. Кухонный гарнитур, водонагреватель, телевизор — всё штатно. Если знаете заранее, что будет тяжёлое — на этапе кладки можно заложить деревянные закладные.</div>
+      </details>
+      <details class="qf-item">
+        <summary>А мыши заводятся?<span class="plus">+</span></summary>
+        <div class="answer">Это миф из 90-х про самодельный материал. Заводской полистиролбетон имеет плотную цементную оболочку — мыши её не прогрызают. За 12 лет работы завода — ни одной жалобы.</div>
+      </details>
+      <details class="qf-item">
+        <summary>Какая гарантия?<span class="plus">+</span></summary>
+        <div class="answer">Если хоть один блок треснет — даём 3 взамен. Расчётный срок службы дома из полистиролбетона — 100+ лет. Морозостойкость F100 (у газоблока F35).</div>
+      </details>
+      <details class="qf-item">
+        <summary>А по теплу — реально ли в 2 раза лучше газоблока?<span class="plus">+</span></summary>
+        <div class="answer">По цифрам — да. Теплопроводность газоблока D500 — 0.14 Вт/м·К, нашего D400 — 0.07. Это значит, что наша стена 400 мм держит столько же тепла, сколько стена газоблока 400 мм + 100 мм минваты сверху. Поэтому в Алматы газоблок ВСЕГДА утепляют, а полистиролбетон — нет.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <div class="container contact-grid">
+    <div>
+      <h2>Остались <span class="yellow">вопросы?</span><br>Звоните или <span class="red">пишите</span></h2>
+      <p>Бесплатный замер на участке с образцом блока. Доставка манипулятором по Алматы и области. Зимняя цена ниже летней — забирайте сейчас.</p>
+    </div>
+    <div class="contact-info">
+      <a href="tel:+77477774434" class="contact-block">
+        <div class="contact-block-icon">📞</div>
+        <div class="contact-block-content">
+          <span class="contact-block-label">Телефон · звонок бесплатный</span>
+          <span class="contact-block-value">8 747 777-44-34</span>
+        </div>
+      </a>
+      <a href="https://wa.me/77477774434" target="_blank" rel="noopener" class="contact-block">
+        <div class="contact-block-icon wa-btn">💬</div>
+        <div class="contact-block-content">
+          <span class="contact-block-label">WhatsApp · отвечаем за 15 минут</span>
+          <span class="contact-block-value">Написать в WhatsApp</span>
+        </div>
+      </a>
+      <div class="contact-block" style="cursor:default">
+        <div class="contact-block-icon" style="background:var(--yellow);color:var(--ink)">🕐</div>
+        <div class="contact-block-content">
+          <span class="contact-block-label">Режим работы</span>
+          <span class="contact-block-value" style="font-size:14px">Пн–Сб: 9:00–18:00 · Вс: 10:00–17:00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>© 2025 Завод полистиролбетона · Алматы</div>
+    <div>Производство по СТ РК и ГОСТ Р 51263</div>
+  </div>
+</footer>
+
+</div><!-- /view-client -->
+
+
+<!-- ============================================================
+     MANAGER VIEW
+     ============================================================ -->
+<div id="view-manager">
+
+<div class="topbar">
+  <div class="m-container topbar-row">
+    <div class="brand">
+      <div class="brand-mark">П</div>
+      <div class="brand-text">
+        <span class="top">Кокпит</span>
+        <span class="bot">шпаргалка продавца</span>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="timer-btn" id="t-toggle" title="Старт/пауза">
+        <svg viewBox="0 0 24 24" fill="currentColor" id="t-icon"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button class="timer-btn" id="t-reset" title="Сброс">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      </button>
+      <button class="lock-btn" id="lock-out" title="Выйти из кокпита">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="m-container m-hero">
+  <span class="m-hero-tag"><span class="dot"></span>сценарий: клиент сравнивает с газоблоком</span>
+  <h1>«У вас дороже газоблока»<br>— <span class="red">идём по шагам</span></h1>
+  <p class="sub">Стандартный сценарий: клиент сравнил цены за куб и решил, что газоблок дешевле. Твоя задача — перевести разговор с «куб vs куб» на «стена vs стена». Калькулятор делает это за тебя — нужно только провести клиента через 5 шагов.</p>
+</div>
+
+<section class="m-container m-sec">
+  <div class="m-sec-head">
+    <span class="m-sec-num">01 · скрипт</span>
+    <h2 class="m-sec-title">5 шагов до <span class="red">закрытия</span></h2>
+    <span class="m-sec-help">кнопка «копировать» под каждой репликой</span>
+  </div>
+
+  <div class="script-wrap">
+    <div class="script-bar">
+      <span class="tag">сравнение с газоблоком</span>
+      <span class="name">«У других дешевле / газоблок выгоднее»</span>
+      <span class="meta">цель: показать честную цифру стены</span>
+    </div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <div class="step-kind say">что говорим · принимаем возражение, не споря</div>
+        <h4>Согласись с фактом и разверни рамку</h4>
+        <div class="quote">
+          Согласен — за куб у газоблока цена ниже, это правда. Только дом строится не из кубов, а из готовых стен. И вот тут уже всё иначе. Можно я покажу на ваших цифрах?
+          <button class="copy-btn" data-copy="Согласен — за куб у газоблока цена ниже, это правда. Только дом строится не из кубов, а из готовых стен. И вот тут уже всё иначе. Можно я покажу на ваших цифрах?">Копировать</button>
+        </div>
+        <div class="why">Никогда не говори клиенту что он не прав. Соглашаешься с фактом → разворачиваешь рамку. «Не куб vs куб, а стена vs стена». Дальше клиент сам разрешит тебе показать.</div>
+        <div class="step-actions"><button class="mini-btn good" data-mark-done>✓ Сделано</button></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <div class="step-kind ask">что спрашиваем · 3 вопроса</div>
+        <h4>Узнай параметры дома</h4>
+        <div class="quote">
+          Площадь дома какая? Этажность — один этаж или два? Толщину стены планируете 300, 400 или 500?
+          <button class="copy-btn" data-copy="Площадь дома какая? Этажность — один этаж или два? Толщину стены планируете 300, 400 или 500?">Копировать</button>
+        </div>
+        <div class="why">Без этих 3 ответов — нечего считать. Если клиент сразу спрашивает «сколько стоит» — отвечаем «Чтобы цифра была честная, не из головы — ответите на 3 вопроса?». Это всегда работает.</div>
+        <div class="step-actions"><button class="mini-btn good" data-mark-done>✓ Сделано</button></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <div class="step-kind do">что делаем · вместе с клиентом</div>
+        <h4>Вводи в калькулятор и называй цифры вслух</h4>
+        <div class="quote">
+          Вводим вашу площадь → этажность → стену. Смотрите: газоблок со всеми слоями получается [сумма] тенге. Полистиролбетон — [сумма] тенге. Разница — [сумма], это [процент]% экономии.
+          <button class="copy-btn" data-copy="Вводим вашу площадь → этажность → стену. Смотрите: газоблок со всеми слоями получается X тенге. Полистиролбетон — Y тенге. Разница — Z тенге, это W процентов экономии.">Копировать</button>
+        </div>
+        <div class="why">Калькулятор у тебя ниже на этой странице. Клиент должен УСЛЫШАТЬ конкретную сумму экономии по СВОЕМУ дому. Не «вы сэкономите», а «вы экономите 770 тысяч на стенах». Цифры всегда сильнее аргументов.</div>
+        <div class="step-actions"><button class="mini-btn good" data-mark-done>✓ Сделано</button></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <div class="step-kind say">что говорим · объясняем разрыв</div>
+        <h4>Расскажи ПОЧЕМУ так выходит</h4>
+        <div class="quote">
+          Газоблок дешевле сам по себе, но к нему придётся докупить минвату 100 мм, пароизоляцию, армирующую сетку и в 2 раза больше штукатурки. Это всё в его стоимости — просто продавец газоблока вам это не озвучит. У нас один материал решает теплоизоляцию и несущую функцию сразу, поэтому утеплитель и пароизоляция не нужны.
+          <button class="copy-btn" data-copy="Газоблок дешевле сам по себе, но к нему придётся докупить минвату 100 мм, пароизоляцию, армирующую сетку и в 2 раза больше штукатурки. Это всё в его стоимости — просто продавец газоблока вам это не озвучит. У нас один материал решает теплоизоляцию и несущую функцию сразу, поэтому утеплитель и пароизоляция не нужны.">Копировать</button>
+        </div>
+        <div class="why">Если просто назвать цифру — кажется что хитришь. Назвал → объяснил физику → клиент верит. Подкрепи фактом про теплопроводность: «у газоблока 0.14, у нас 0.07 — в 2 раза теплее».</div>
+        <div class="step-actions"><button class="mini-btn good" data-mark-done>✓ Сделано</button></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <div class="step-kind do">что делаем · закрываем на действие</div>
+        <h4>Передай ссылку и назначь точку касания</h4>
+        <div class="quote">
+          Сейчас отправлю вам этот калькулятор в WhatsApp — посмотрите дома вечером, покрутите свои параметры, покажете жене или прорабу. Я наберу в среду в 17:00 — обсудим. Если нужно — бесплатно подъеду на участок с образцом блока, дам пощупать. Договорились?
+          <button class="copy-btn" data-copy="Сейчас отправлю вам этот калькулятор в WhatsApp — посмотрите дома вечером, покрутите свои параметры, покажете жене или прорабу. Я наберу в среду в 17:00 — обсудим. Если нужно — бесплатно подъеду на участок с образцом блока, дам пощупать. Договорились?">Копировать</button>
+        </div>
+        <div class="why">НЕ «подумайте» (расплывчато). А конкретно: «посмотрите → покажите → среда 17:00». Назначаем точку следующего касания. Образец на участок — мощный закрывающий ход, после него отказы редкость.</div>
+        <div class="step-actions"><button class="mini-btn good" data-mark-done>✓ Сделано</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-container m-sec">
+  <div class="m-sec-head">
+    <span class="m-sec-num">02 · считаем + возражения</span>
+    <h2 class="m-sec-title">Считай <span class="red">в моменте</span></h2>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <div class="mini-calc">
+        <div class="mc-head">
+          <h3>Стена под ключ</h3>
+          <span class="live-dot"></span>
+        </div>
+        <div class="mc-body">
+          <div class="mc-grid">
+            <div class="mc-field"><label>Площадь дома, м²</label><input type="number" id="mc-area" value="120" min="20" max="2000" step="10"></div>
+            <div class="mc-field"><label>Высота этажа, м</label><input type="number" id="mc-height" value="2.8" step="0.1"></div>
+            <div class="mc-field"><label>Этажность</label><select id="mc-floors"><option value="1">1 этаж</option><option value="1.5">1.5 этажа</option><option value="2">2 этажа</option></select></div>
+            <div class="mc-field"><label>Стена, мм</label><select id="mc-thick"><option value="300">300 мм</option><option value="400" selected>400 мм</option><option value="500">500 мм</option></select></div>
+          </div>
+
+          <div class="mc-result">
+            <div class="mc-result-row them"><span class="l">Газоблок (полная стена)</span><span class="v" id="mc-them">— ₸</span></div>
+            <div class="mc-result-row us"><span class="l">Полистиролбетон</span><span class="v" id="mc-us">— ₸</span></div>
+            <div class="mc-result-row savings"><span class="l">Экономия клиента</span><span class="v" id="mc-save">— ₸</span></div>
+          </div>
+
+          <div class="mc-actions">
+            <button class="mc-btn primary" id="mc-send-wa">Отправить в WhatsApp</button>
+            <button class="mc-btn secondary" id="mc-copy-num">Скопировать сумму</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolkit">
+        <div class="tk-head"><h3>Инструменты звонка</h3></div>
+        <div class="tk-tabs">
+          <button class="tk-tab active" data-tab="links">📤 WhatsApp</button>
+          <button class="tk-tab" data-tab="crm">📝 CRM</button>
+          <button class="tk-tab" data-tab="cheat">📚 Шпаргалка</button>
+          <button class="tk-tab" data-tab="checklist">✅ Чек-лист</button>
+        </div>
+        <div class="tk-content">
+          <div class="tk-pane active" data-pane="links">
+            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.4">Готовое сообщение клиенту со ссылкой на калькулятор и UTM-меткой.</p>
+            <div class="tk-input-row">
+              <input class="tk-input" id="lk-name" placeholder="Имя клиента" type="text">
+              <input class="tk-input" id="lk-phone" placeholder="+7 ___ ___ __ __" type="tel">
+            </div>
+            <div class="tk-output" id="lk-output">Заполни — соберём сообщение.</div>
+            <div class="tk-actions">
+              <button class="mini-btn" id="lk-copy">📋 Скопировать текст</button>
+              <button class="mini-btn good" id="lk-open">📲 Открыть в WhatsApp</button>
+            </div>
+          </div>
+          <div class="tk-pane" data-pane="crm">
+            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.4">Готовый текст для заметки в CRM с твоим расчётом.</p>
+            <div class="tk-input-row">
+              <input class="tk-input" id="cn-name" placeholder="Имя клиента" type="text">
+              <select class="tk-input" id="cn-stage">
+                <option>Первичный контакт</option>
+                <option>Замер согласован</option>
+                <option>Смета отправлена</option>
+                <option>Думает / возражение</option>
+                <option>Отказ — выбрал газоблок</option>
+                <option>Готов к договору</option>
+              </select>
+            </div>
+            <input class="tk-input" id="cn-detail" placeholder="Что обсудили (1 строка)" type="text" style="width:100%;margin-bottom:8px">
+            <input class="tk-input" id="cn-next" placeholder="Следующий шаг и когда" type="text" style="width:100%;margin-bottom:12px">
+            <div class="tk-output" id="cn-output">Заполни — соберётся заметка.</div>
+            <div class="tk-actions">
+              <button class="mini-btn" id="cn-copy">📋 Скопировать заметку</button>
+            </div>
+          </div>
+          <div class="tk-pane" data-pane="cheat">
+            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.4">Цифры наизусть. Если забыл — сюда.</p>
+            <div class="cheat">
+              <div class="cheat-card"><div class="l">Теплопроводность</div><div class="v"><em>0.07</em> vs 0.14 — в 2× теплее</div></div>
+              <div class="cheat-card"><div class="l">Морозостойкость</div><div class="v"><em>F100</em> vs F35</div></div>
+              <div class="cheat-card"><div class="l">Водопоглощение</div><div class="v"><em>4%</em> vs 25% — не сыреет</div></div>
+              <div class="cheat-card"><div class="l">Срок службы</div><div class="v"><em>100+</em> vs 50–70 лет</div></div>
+              <div class="cheat-card"><div class="l">Отопление 100 м²</div><div class="v"><em>~18 000</em> vs 35–45 тыс ₸</div></div>
+              <div class="cheat-card"><div class="l">Экономия (120 м²)</div><div class="v"><em>~770 000</em> ₸ на стенах</div></div>
+              <div class="cheat-card"><div class="l">Толщина штукатурки</div><div class="v"><em>8–10</em> vs 15–20 мм + сетка</div></div>
+              <div class="cheat-card"><div class="l">Прочность на анкер</div><div class="v"><em>40 кг</em> на 1 шуруп</div></div>
+              <div class="cheat-card"><div class="l">Пожарный класс</div><div class="v"><em>НГ</em> — негорючий</div></div>
+              <div class="cheat-card"><div class="l">Гарантия</div><div class="v"><em>1 треснет → 3</em> взамен</div></div>
+            </div>
+          </div>
+          <div class="tk-pane" data-pane="checklist">
+            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.4">Не клади трубку, пока не пройдёшь все пункты.</p>
+            <div class="checklist" id="checklist">
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Узнал имя и обращался по нему</div><div class="check-help">Минимум 3 раза за разговор</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Узнал площадь и этажность</div><div class="check-help">Без этого нельзя считать</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Узнал стадию проекта</div><div class="check-help">Думает / проект / уже копают</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Назвал экономию в ₸</div><div class="check-help">Конкретная цифра по его дому</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Отправил калькулятор в WA</div><div class="check-help">Чтобы клиент сам покрутил</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Предложил замер с образцом</div><div class="check-help">Сильный закрывающий ход</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Зафиксировал день+время касания</div><div class="check-help">«В среду в 17:00», не «как-нибудь»</div></div></div>
+              <div class="check-item"><div class="check-box"></div><div><div class="check-text">Заполнил CRM</div><div class="check-help">Сразу, пока в голове</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="obj-wrap">
+        <div class="obj-head">
+          <h3>Возражения клиента</h3>
+          <span class="badge" id="obj-count">15</span>
+        </div>
+        <div class="obj-search">
+          <input type="text" id="obj-search" placeholder="🔍 Найти возражение...">
+        </div>
+        <div class="obj-list" id="obj-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="m-footer">Внутренний инструмент · #m в URL открывает кокпит · Завод полистиролбетона Алматы</div>
+
+<button class="fab" id="fab-obj" title="Возражения">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4a2 2 0 0 0-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
+</button>
+<div class="drawer-bg" id="drawer-bg"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-handle"></div>
+  <div style="padding:0 20px 24px">
+    <div class="obj-head" style="background:transparent;border:none;padding:8px 0 16px">
+      <h3>Возражения клиента</h3>
+      <span class="badge">15</span>
+    </div>
+    <div class="obj-search">
+      <input type="text" id="obj-search-m" placeholder="🔍 Найти возражение..." style="width:100%;padding:10px 14px;border:2px solid var(--line);border-radius:6px;background:#fff;font-family:inherit;font-size:14px">
+    </div>
+    <div class="obj-list" id="obj-list-m" style="max-height:60vh"></div>
+  </div>
+</div>
+
+</div><!-- /view-manager -->
+
+
+<!-- ============================================================
+     LOCK MODAL
+     ============================================================ -->
+<div class="lock-overlay" id="lock-overlay">
+  <div class="lock-card">
+    <div class="lock-icon">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+    </div>
+    <h3>Доступ к кокпиту</h3>
+    <p>Внутренний инструмент продавца. Введи пароль, чтобы открыть.</p>
+    <input class="lock-input" id="lock-input" type="password" placeholder="••••" autocomplete="off" inputmode="numeric">
+    <div class="lock-error" id="lock-error">&nbsp;</div>
+    <div class="lock-actions">
+      <button class="lock-cancel" id="lock-cancel">Отмена</button>
+      <button class="lock-go" id="lock-go">Войти</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Готово</div>
+
+<script>
+/* ============================================================
+   SHARED HELPERS
+   ============================================================ */
+function copyText(s){
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s).catch(()=>fallbackCopy(s));
+  else fallbackCopy(s);
+}
+function fallbackCopy(s){
+  const ta = document.createElement('textarea'); ta.value=s; ta.style.position='fixed'; ta.style.left='-9999px';
+  document.body.appendChild(ta); ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  document.body.removeChild(ta);
+}
+function showToast(msg){
+  const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2500);
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(n){ if(!isFinite(n)) return '—'; return Math.round(n).toLocaleString('ru-RU').replace(/,/g,' ')+' ₸'; }
+function fmtN(n){ return Math.round(n).toLocaleString('ru-RU').replace(/,/g,' '); }
+
+/* ============================================================
+   CLIENT: calculator + lead form
+   ============================================================ */
+const state = {
+  area: 120, height: 2.8, floors: 1, thick: 400,
+  prices: { poly: 35000, gas: 28000, glue: 1500, insul: 7000, vapor: 800, plaster: 2200, plasterMesh: 700 }
+};
+
+function calc(){
+  const side = Math.sqrt(state.area), perimeter = 4*side;
+  let gross = state.floors===1 ? perimeter*state.height : state.floors===1.5 ? perimeter*state.height*1.5 : perimeter*state.height*2;
+  const wallsM2 = gross*0.82;
+  const t = state.thick/1000;
+  const blockVol = wallsM2*t;
+  const themBlock = blockVol*state.prices.gas;
+  const themGlue  = blockVol*state.prices.glue;
+  const themInsul = wallsM2*state.prices.insul;
+  const themVapor = wallsM2*state.prices.vapor;
+  const themPlaster = wallsM2*(state.prices.plaster*1.7 + state.prices.plasterMesh + state.prices.plaster*1.0);
+  const themTotal = themBlock+themGlue+themInsul+themVapor+themPlaster;
+  const usBlock = blockVol*state.prices.poly;
+  const usGlue  = blockVol*state.prices.glue;
+  const usPlaster = wallsM2*(state.prices.plaster*1.0 + state.prices.plaster*0.8);
+  const usTotal = usBlock+usGlue+usPlaster;
+  return { wallsM2, blockVol,
+    them:{block:themBlock,glue:themGlue,insul:themInsul,vapor:themVapor,plaster:themPlaster,total:themTotal,perM2:wallsM2>0?themTotal/wallsM2:0},
+    us:{block:usBlock,glue:usGlue,plaster:usPlaster,total:usTotal,perM2:wallsM2>0?usTotal/wallsM2:0},
+    savings:themTotal-usTotal, pct: themTotal>0?(themTotal-usTotal)/themTotal*100:0
+  };
+}
+
+function render(){
+  const r = calc();
+  document.getElementById('r-walls').textContent = fmtN(r.wallsM2);
+  document.getElementById('r-volume').textContent = r.blockVol.toFixed(1).replace('.', ',');
+  document.getElementById('r-them-total').textContent = fmt(r.them.total);
+  document.getElementById('r-us-total').textContent = fmt(r.us.total);
+  document.getElementById('r-them-sum').textContent = fmt(r.them.total);
+  document.getElementById('r-us-sum').textContent = fmt(r.us.total);
+  document.getElementById('r-them-block').textContent = fmt(r.them.block);
+  document.getElementById('r-them-glue').textContent = fmt(r.them.glue);
+  document.getElementById('r-them-insul').textContent = fmt(r.them.insul);
+  document.getElementById('r-them-vapor').textContent = fmt(r.them.vapor);
+  document.getElementById('r-them-plaster').textContent = fmt(r.them.plaster);
+  document.getElementById('r-us-block').textContent = fmt(r.us.block);
+  document.getElementById('r-us-glue').textContent = fmt(r.us.glue);
+  document.getElementById('r-us-plaster').textContent = fmt(r.us.plaster);
+  document.getElementById('r-savings').textContent = fmt(r.savings);
+  document.getElementById('r-savings-pct').textContent = `это около ${r.pct.toFixed(0)}% от стоимости стен`;
+  const max = Math.max(r.them.total, r.us.total) || 1;
+  document.getElementById('r-them-bar').style.width = (r.them.total/max*100)+'%';
+  document.getElementById('r-us-bar').style.width = (r.us.total/max*100)+'%';
+  document.querySelector('[data-them-price]').textContent = '≈ ' + fmt(r.them.perM2) + '/м²';
+  document.querySelector('[data-us-price]').textContent = '≈ ' + fmt(r.us.perM2) + '/м²';
+}
+
+[['i-area', v=>state.area=+v||0],
+ ['i-height', v=>state.height=+v||0],
+ ['p-poly', v=>state.prices.poly=+v||0],
+ ['p-gas', v=>state.prices.gas=+v||0],
+ ['p-insul', v=>state.prices.insul=+v||0],
+ ['p-plaster', v=>state.prices.plaster=+v||0]].forEach(([id,set]) => {
+  const el = document.getElementById(id);
+  if(el) el.addEventListener('input', e=>{set(e.target.value); render();});
+});
+document.querySelectorAll('#seg-floors button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#seg-floors button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); state.floors = +b.dataset.v; render();
+}));
+document.querySelectorAll('#seg-thick button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#seg-thick button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); state.thick = +b.dataset.v; render();
+}));
+
+/* === Configuration === */
+const CRM_WEBHOOK = '';
+const MANAGER_WHATSAPP = '77477774434';
+const MANAGER_PASSWORD = '123';
+const SITE_URL_FOR_CALC = location.origin + location.pathname;
+
+function getUTM(){
+  const p = new URLSearchParams(location.search);
+  return ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].reduce((a,k)=>(a[k]=p.get(k)||'',a),{referrer:document.referrer||''});
+}
+function payload(name, phone){
+  const r = calc();
+  return {
+    source:'Калькулятор полистиролбетон', crm_tag:'CALCULATOR_LEAD',
+    name, phone,
+    inputs:{area:state.area,height:state.height,floors:state.floors,thick_mm:state.thick,prices:state.prices},
+    result:{walls_m2:Math.round(r.wallsM2),blocks_m3:+r.blockVol.toFixed(2),
+      gasblock_total:Math.round(r.them.total),poly_total:Math.round(r.us.total),
+      savings:Math.round(r.savings),savings_pct:+r.pct.toFixed(1)},
+    utm:getUTM(),page_url:location.href,timestamp:new Date().toISOString()
+  };
+}
+async function send(p){
+  if(!CRM_WEBHOOK) return false;
+  try{ const r=await fetch(CRM_WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)}); return r.ok; }
+  catch(e){ return false; }
+}
+function waFallback(p){
+  const text = encodeURIComponent(`Заявка с калькулятора:
+Имя: ${p.name}
+Телефон: ${p.phone}
+Дом: ${p.inputs.area} м², ${p.inputs.floors} эт., стена ${p.inputs.thick_mm} мм
+Площадь стен: ${p.result.walls_m2} м²
+Газоблок: ${fmt(p.result.gasblock_total)}
+Полистиролбетон: ${fmt(p.result.poly_total)}
+Экономия: ${fmt(p.result.savings)} (${p.result.savings_pct}%)`);
+  window.open(`https://wa.me/${MANAGER_WHATSAPP}?text=${text}`, '_blank');
+}
+function validPhone(p){return p.replace(/\D/g,'').length>=10;}
+
+document.getElementById('lead-submit').addEventListener('click', async () => {
+  const name=document.getElementById('lead-name').value.trim();
+  const phone=document.getElementById('lead-phone').value.trim();
+  if(!validPhone(phone)){showToast('Введите телефон');return;}
+  const p=payload(name,phone);
+  const ok=await send(p);
+  if(ok){
+    showToast('Заявка отправлена. Перезвоним в течение часа.');
+    document.getElementById('lead-name').value=''; document.getElementById('lead-phone').value='';
+  } else {
+    waFallback(p);
+    if(!CRM_WEBHOOK) showToast('Открываем WhatsApp с расчётом');
+  }
+});
+
+function mask(input){
+  input.addEventListener('input', e => {
+    let d=e.target.value.replace(/\D/g,'');
+    if(d.startsWith('8')) d='7'+d.slice(1);
+    if(!d.startsWith('7')) d='7'+d;
+    d=d.slice(0,11);
+    let out='+7';
+    if(d.length>1) out+=' '+d.slice(1,4);
+    if(d.length>4) out+=' '+d.slice(4,7);
+    if(d.length>7) out+=' '+d.slice(7,9);
+    if(d.length>9) out+=' '+d.slice(9,11);
+    e.target.value=out;
+  });
+}
+mask(document.getElementById('lead-phone'));
+render();
+
+/* ============================================================
+   MANAGER: objections + script + tools + timer
+   ============================================================ */
+const OBJECTIONS = [
+  { tag:'price', q:'У вас дороже газоблока', a:'Да, за куб дороже. Но дом строится не из кубов — из стен. Стена газоблока требует утеплитель, пароизоляцию и в 2 раза больше штукатурки с сеткой. Если посчитать всё вместе, наша стена выходит на 25-30% дешевле. Хотите я при вас прямо сейчас в калькуляторе посчитаю по вашему дому?', tip:'Никогда не спорь с фактом «дороже за куб» — он правдив. Перенаправь рамку: «не куб, а стена».' },
+  { tag:'price', q:'Это вообще дорого, бюджет ограничен', a:'Понимаю — у всех бюджет ограничен. Поэтому я и предлагаю посмотреть калькулятор: там не наша «фантазийная» цена, а стена под ключ со всеми материалами и работой. По факту чем меньше у вас бюджет — тем выгоднее полистиролбетон, потому что вы экономите на утеплителе, мембранах и работе. Какая площадь у дома? Покажу цифру.', tip:'«Дорого» почти никогда не про деньги, а про восприятие ценности. Калькулятор делает ценность измеримой.' },
+  { tag:'compare', q:'Газоблок такой же тёплый', a:'Не такой же. У газоблока D500 теплопроводность 0.14, у нашего D400 — 0.07. Ровно в 2 раза. Это значит наша стена 400 мм держит столько же тепла, сколько стена газоблока 400 мм + 100 мм минваты сверху. Поэтому в Алматы газоблок ВСЕГДА утепляют, а полистиролбетон — нет.', tip:'Цифры теплопроводности — главный аргумент. Запомни: 0.07 vs 0.14.' },
+  { tag:'fear', q:'А не горит ли он? Там же пенопласт', a:'Нет. Пенопластовые гранулы изолированы цементной матрицей — кислорода нет, гореть нечему. По СНиП и ГОСТ материал имеет класс пожарной опасности НГ — негорючий. Это тот же класс что у газоблока и бетона. Не путайте с фасадным пенопластом — это совсем другая история.', tip:'Самый частый страх. Объясни физику: гранулы в цементе ≠ открытый пенопласт.' },
+  { tag:'fear', q:'А мыши заводятся?', a:'Это миф из 90-х про самодельный полистиролбетон. Заводской материал имеет плотную цементную оболочку — мыши её не прогрызают. Реально мыши живут в каркасных стенах с минватой. У нас за 12 лет работы — ни одной жалобы.', tip:'Скажи: «Ни одной жалобы за 12 лет» — сильнее любых аргументов.' },
+  { tag:'fear', q:'А не отпотевает ли стена?', a:'Нет, как раз наоборот. У газоблока с минватой проблема: точка росы попадает на стык блока и утеплителя — там конденсируется влага и заводится плесень. У полистиролбетона стена однородная, точка росы внутри материала, влага распределяется и выходит наружу. Поэтому пароизоляция нам не нужна, а газоблоку — обязательна.', tip:'«Точка росы» звучит технично — клиент верит. Упомяни «у газоблока плесень в стыке утеплителя».' },
+  { tag:'fear', q:'А прочности хватит на 2 этажа?', a:'Да, спокойно. Полистиролбетон D500-D600 уверенно держит 2 этажа с правильным армопоясом. Завод выпускает блоки разной плотности — для несущих стен берём плотнее, для перегородок — легче. На 3 этажа применяется каркасная схема. Если у вас проект — пришлите, я с инженером посмотрим.', tip:'Если есть проект — попроси прислать. Это уже техническая воронка → конверсия выше.' },
+  { tag:'fear', q:'А кухонный гарнитур повесить можно?', a:'Можно, на анкерные дюбели. У нас тестировали — на 1 анкерный шуруп держит 40 кг. Кухня, водонагреватель, телевизор, навесной фасад с подсистемой — всё штатно. Если знаете заранее что будет тяжёлое — на этапе кладки можно заложить деревянные закладные.', tip:'Цифра 40 кг — стандартная и впечатляющая.' },
+  { tag:'compare', q:'У других дешевле, видел объявление', a:'Покажете объявление? Часто бывает у «дешёвых» — кустарное производство во дворе, без сертификатов, размер блока пляшет, при кладке получается перерасход на клей и штукатурку. У нас завод с 2012 года, СТ РК и ГОСТ, гарантия «треснет 1 — даём 3». Всё это входит в цену. Если хотите — посоветую какие ещё проверенные заводы есть.', tip:'НЕ ругай конкурента. Объясни ЧТО входит в нашу цену. «Посоветую кого ещё посмотреть» — обезоруживает.' },
+  { tag:'compare', q:'Я уже купил газоблок', a:'Понимаю — поезд ушёл, давить смысла нет. Один совет: если ещё не клали, газоблок ОБЯЗАТЕЛЬНО утепляйте 100 мм минваты + пароизоляция, иначе зимой будете отапливать улицу. Если будет следующий объект — пристройка, гараж, баня — наберите. Калькулятор всё равно отправлю на память.', tip:'НЕ продавай тому кто уже купил. Дай совет, оставь дверь приоткрытой.' },
+  { tag:'delay', q:'Мне нужно подумать / посоветоваться', a:'Конечно. Знаете что — я отправлю прямо сейчас в WhatsApp ссылку на калькулятор. Покажите жене / прорабу — у кого вы советуетесь. Чтобы у них тоже были конкретные цифры. И давайте договоримся: я наберу в среду в 17:00 — спрошу что решили. Так удобно?', tip:'«Подумаю» = «у меня нет следующего шага». Дай шаг + назначь точное время твоего звонка.' },
+  { tag:'delay', q:'Перезвоните позже / я сам наберу', a:'Хорошо. Только давайте конкретно: в среду в 17:00 удобно? Просто чтобы я не дёргал, а вы знали что я не пропаду. И сразу пришлю калькулятор — посмотрите на досуге.', tip:'«Я сам наберу» = практически всегда не наберёт. Жёстко фиксируй: день + время.' },
+  { tag:'price', q:'Можно скидку?', a:'Скидку — нет, цена прямо от завода без посредников. Но если вы готовы зимой — есть зимняя цена, она ниже летней на 10-15%, потому что зимой меньше спроса. Заберёте летом, когда стройка пойдёт. Интересно посмотреть условия?', tip:'Никогда не скидывай просто так. Зимняя цена / акция — это ОБМЕН (он берёт раньше → дешевле).' },
+  { tag:'fear', q:'А с годами не разрушится?', a:'По расчёту — 100+ лет. Морозостойкость F100 — это значит блок выдерживает 100 циклов глубокой заморозки и оттайки без потери прочности. У газоблока F35. Первые серийные дома из полистиролбетона в СНГ стоят с 90-х в полной исправности — 30+ лет уже точно подтверждено.', tip:'F100 vs F35. Простыми словами: «100 зим без проблем».' },
+  { tag:'fear', q:'А отделать сложнее?', a:'Наоборот, проще. Штукатурка ложится тонким слоем 8-10 мм без сетки, потому что материал не впитывает воду как губка. На газоблок надо 15-20 мм + армирующая сетка обязательно — иначе пойдут трещины. Под обои или плитку — стандартная грунтовка и шпаклёвка.', tip:'«Сетка под штукатурку» — у газоблока неподменяемая статья расходов.' }
+];
+
+function renderObjections(filter='', containerId='obj-list'){
+  const f = filter.trim().toLowerCase();
+  const items = OBJECTIONS.filter(o => !f || o.q.toLowerCase().includes(f) || o.a.toLowerCase().includes(f));
+  const tagLabels = {price:'цена', fear:'страх', compare:'сравнение', delay:'затягивание'};
+  const html = items.map(o => `
+    <details class="obj-item">
+      <summary>
+        <span class="obj-q">${escapeHtml(o.q)}</span>
+        <span class="obj-tag ${o.tag}">${tagLabels[o.tag]||o.tag}</span>
+        <span class="arrow">+</span>
+      </summary>
+      <div class="obj-answer">
+        <div class="quote">${escapeHtml(o.a)}<button class="copy-btn" data-copy="${escapeHtml(o.a)}">Копировать</button></div>
+        ${o.tip?`<div class="tip">${escapeHtml(o.tip)}</div>`:''}
+      </div>
+    </details>`).join('') || '<div style="padding:20px;text-align:center;color:var(--muted);font-size:13px">Ничего не найдено</div>';
+  document.getElementById(containerId).innerHTML = html;
+  document.querySelectorAll('#'+containerId+' .copy-btn').forEach(b => {
+    b.addEventListener('click', e => {
+      e.stopPropagation(); e.preventDefault();
+      copyText(b.dataset.copy);
+      b.classList.add('copied'); b.textContent='✓';
+      setTimeout(()=>{b.classList.remove('copied'); b.textContent='Копировать';}, 1500);
+    });
+  });
+}
+
+let mgrInited = false;
+function initManager(){
+  if(mgrInited) return; mgrInited = true;
+
+  renderObjections('', 'obj-list');
+  renderObjections('', 'obj-list-m');
+  document.getElementById('obj-search').addEventListener('input', e => renderObjections(e.target.value, 'obj-list'));
+  document.getElementById('obj-search-m').addEventListener('input', e => renderObjections(e.target.value, 'obj-list-m'));
+
+  document.querySelectorAll('.script-wrap .copy-btn').forEach(b => {
+    b.addEventListener('click', e => {
+      e.stopPropagation();
+      copyText(b.dataset.copy);
+      b.classList.add('copied'); b.textContent = 'Скопировано';
+      setTimeout(()=>{b.classList.remove('copied'); b.textContent='Копировать';}, 1500);
+    });
+  });
+  document.querySelectorAll('[data-mark-done]').forEach(b => {
+    b.addEventListener('click', () => b.closest('.step').classList.toggle('done'));
+  });
+
+  function calcMini(){
+    const area = +document.getElementById('mc-area').value || 0;
+    const h = +document.getElementById('mc-height').value || 0;
+    const fl = +document.getElementById('mc-floors').value || 1;
+    const t = (+document.getElementById('mc-thick').value || 400) / 1000;
+    const side = Math.sqrt(area), perimeter = 4*side;
+    let gross = fl===1 ? perimeter*h : fl===1.5 ? perimeter*h*1.5 : perimeter*h*2;
+    const walls = gross*0.82;
+    const blockVol = walls*t;
+    const P = state.prices;
+    const them = walls*P.insul + walls*P.vapor + walls*(P.plaster*1.7+P.plasterMesh+P.plaster*1.0) + blockVol*P.gas + blockVol*P.glue;
+    const us = blockVol*P.poly + blockVol*P.glue + walls*(P.plaster*1.0+P.plaster*0.8);
+    return { walls, blockVol, them, us, save: them-us, pct: them>0?(them-us)/them*100:0 };
+  }
+  function renderMini(){
+    const r = calcMini();
+    document.getElementById('mc-them').textContent = fmt(r.them);
+    document.getElementById('mc-us').textContent = fmt(r.us);
+    document.getElementById('mc-save').textContent = fmt(r.save) + ` (${r.pct.toFixed(0)}%)`;
+  }
+  ['mc-area','mc-height','mc-floors','mc-thick'].forEach(id => document.getElementById(id).addEventListener('input', renderMini));
+  renderMini();
+
+  document.getElementById('mc-copy-num').addEventListener('click', () => {
+    const r = calcMini();
+    copyText(`Газоблок: ${fmt(r.them)}\nПолистиролбетон: ${fmt(r.us)}\nЭкономия: ${fmt(r.save)} (${r.pct.toFixed(0)}%)`);
+    showToast('Сумма скопирована');
+  });
+
+  document.getElementById('mc-send-wa').addEventListener('click', () => {
+    const r = calcMini();
+    const phone = (document.getElementById('lk-phone').value || '').replace(/\D/g,'');
+    const name = document.getElementById('lk-name').value.trim();
+    const greeting = name ? `${name}, ` : '';
+    const text = encodeURIComponent(`${greeting}как и обещал, отправляю расчёт по вашему дому:
+
+Готовая стена под ключ:
+• Газоблок (со всеми слоями): ${fmt(r.them)}
+• Полистиролбетон: ${fmt(r.us)}
+• Ваша экономия: ${fmt(r.save)} (${r.pct.toFixed(0)}%)
+
+Можно покрутить параметры самому здесь:
+${SITE_URL_FOR_CALC}?utm_source=manager&utm_medium=whatsapp
+
+Если вопросы — я на связи.`);
+    if(phone.length >= 10){
+      window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+    } else {
+      copyText(decodeURIComponent(text));
+      showToast('Введите телефон — пока скопировал текст');
+    }
+  });
+
+  document.querySelectorAll('.tk-tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tk-tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.tk-pane').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    document.querySelector(`.tk-pane[data-pane="${t.dataset.tab}"]`).classList.add('active');
+  }));
+
+  function rebuildLink(){
+    const name = document.getElementById('lk-name').value.trim();
+    const greeting = name ? `${name}, к` : 'К';
+    const txt = `${greeting}ак договорились, прикладываю калькулятор честной цены стены — он считает не только блок, а всё что реально нужно купить (утеплитель, пароизоляцию, штукатурку с сеткой):
+
+🔗 ${SITE_URL_FOR_CALC}?utm_source=manager&utm_medium=whatsapp&utm_campaign=compare
+
+Введите свои параметры — увидите разницу в готовой цене за квадратный метр стены. Покажите цифру жене / прорабу — обычно после этого вопрос «что дешевле» закрывается за 5 минут.
+
+Я наберу в среду в 17:00 — обсудим что решили.`;
+    document.getElementById('lk-output').textContent = txt;
+  }
+  ['lk-name','lk-phone'].forEach(id => document.getElementById(id).addEventListener('input', rebuildLink));
+  rebuildLink();
+  document.getElementById('lk-copy').addEventListener('click', () => { copyText(document.getElementById('lk-output').textContent); showToast('Скопировано'); });
+  document.getElementById('lk-open').addEventListener('click', () => {
+    const phone = (document.getElementById('lk-phone').value || '').replace(/\D/g,'');
+    const text = encodeURIComponent(document.getElementById('lk-output').textContent);
+    if(phone.length >= 10) window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+    else showToast('Введите телефон клиента');
+  });
+
+  function rebuildCRM(){
+    const name = document.getElementById('cn-name').value.trim() || '[Имя]';
+    const stage = document.getElementById('cn-stage').value;
+    const detail = document.getElementById('cn-detail').value.trim() || '—';
+    const next = document.getElementById('cn-next').value.trim() || '—';
+    const r = calcMini();
+    const date = new Date().toLocaleDateString('ru-RU');
+    document.getElementById('cn-output').textContent = `[${date}] ${name} — ${stage}
+
+📍 Что обсудили: ${detail}
+💰 Расчёт по дому:
+   • Газоблок: ${fmt(r.them)}
+   • Полистиролбетон: ${fmt(r.us)}
+   • Экономия: ${fmt(r.save)} (${r.pct.toFixed(0)}%)
+🎯 Следующий шаг: ${next}
+
+Менеджер: [Имя]`;
+  }
+  ['cn-name','cn-stage','cn-detail','cn-next'].forEach(id => document.getElementById(id).addEventListener('input', rebuildCRM));
+  rebuildCRM();
+  document.getElementById('cn-copy').addEventListener('click', () => { copyText(document.getElementById('cn-output').textContent); showToast('Заметка скопирована'); });
+
+  document.querySelectorAll('#checklist .check-item').forEach(it => it.addEventListener('click', () => it.classList.toggle('done')));
+
+  let tStart=0, tElapsed=0, tRunning=false, tInt=null;
+  const tEl = document.getElementById('timer'), tIcon = document.getElementById('t-icon');
+  function tFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+  function tTick(){tEl.textContent = tFmt(tElapsed + (tRunning?Date.now()-tStart:0))}
+  function tToggle(){
+    if(tRunning){tElapsed += Date.now()-tStart; tRunning=false; clearInterval(tInt); tEl.classList.remove('live'); tIcon.innerHTML='<path d="M8 5v14l11-7z"/>';}
+    else{tStart=Date.now(); tRunning=true; tInt=setInterval(tTick,500); tEl.classList.add('live'); tIcon.innerHTML='<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';}
+    tTick();
+  }
+  function tReset(){tElapsed=0; tStart=Date.now(); if(tRunning){clearInterval(tInt); tInt=setInterval(tTick,500);} tTick();}
+  document.getElementById('t-toggle').addEventListener('click', tToggle);
+  document.getElementById('t-reset').addEventListener('click', tReset);
+
+  const drawer = document.getElementById('drawer'), drawerBg = document.getElementById('drawer-bg');
+  document.getElementById('fab-obj').addEventListener('click', () => {drawer.classList.add('open'); drawerBg.classList.add('open');});
+  drawerBg.addEventListener('click', () => {drawer.classList.remove('open'); drawerBg.classList.remove('open');});
+
+  document.getElementById('lock-out').addEventListener('click', () => {
+    if(confirm('Выйти из кокпита?')){
+      try{ localStorage.removeItem('mgr_unlocked'); }catch(e){}
+      location.hash = '';
+      document.body.dataset.mode = 'client';
+      window.scrollTo(0,0);
+      showToast('Кокпит закрыт');
+    }
+  });
+}
+
+/* ============================================================
+   MODE / LOCK
+   ============================================================ */
+const lockOverlay = document.getElementById('lock-overlay');
+const lockInput = document.getElementById('lock-input');
+const lockError = document.getElementById('lock-error');
+
+function openLock(){
+  lockOverlay.classList.add('show');
+  lockError.innerHTML = '&nbsp;';
+  lockInput.value = '';
+  setTimeout(()=>lockInput.focus(), 50);
+}
+function closeLock(){lockOverlay.classList.remove('show');}
+function tryUnlock(){
+  if(lockInput.value === MANAGER_PASSWORD){
+    try{ localStorage.setItem('mgr_unlocked', '1'); }catch(e){}
+    closeLock();
+    enterManager();
+  } else {
+    lockInput.classList.add('shake');
+    lockError.textContent = 'Неверный пароль';
+    setTimeout(()=>lockInput.classList.remove('shake'), 400);
+    lockInput.select();
+  }
+}
+function enterManager(){
+  document.body.dataset.mode = 'manager';
+  initManager();
+  window.scrollTo(0,0);
+}
+
+document.getElementById('lock-go').addEventListener('click', tryUnlock);
+document.getElementById('lock-cancel').addEventListener('click', () => {
+  closeLock();
+  if(location.hash === '#m' || location.hash === '#manager') location.hash = '';
+});
+lockInput.addEventListener('keydown', e => { if(e.key === 'Enter') tryUnlock(); });
+lockOverlay.addEventListener('click', e => { if(e.target === lockOverlay){ closeLock(); if(location.hash === '#m' || location.hash === '#manager') location.hash = ''; } });
+
+function checkHash(){
+  if(location.hash === '#m' || location.hash === '#manager'){
+    let unlocked = false;
+    try{ unlocked = localStorage.getItem('mgr_unlocked') === '1'; }catch(e){}
+    if(unlocked) enterManager();
+    else openLock();
+  }
+}
+window.addEventListener('hashchange', checkHash);
+
+let logoClicks = 0, logoClickTimer = null;
+document.getElementById('logo-trigger').addEventListener('click', e => {
+  e.preventDefault();
+  logoClicks++;
+  clearTimeout(logoClickTimer);
+  if(logoClicks >= 3){
+    logoClicks = 0;
+    let unlocked = false;
+    try{ unlocked = localStorage.getItem('mgr_unlocked') === '1'; }catch(e){}
+    if(unlocked) enterManager();
+    else openLock();
+  } else {
+    logoClickTimer = setTimeout(()=>{ logoClicks = 0; }, 800);
+  }
+});
+
+(function init(){
+  let unlocked = false;
+  try{ unlocked = localStorage.getItem('mgr_unlocked') === '1'; }catch(e){}
+  if(unlocked && (location.hash === '#m' || location.hash === '#manager')){
+    enterManager();
+  } else if(location.hash === '#m' || location.hash === '#manager'){
+    openLock();
+  }
+})();
+</script>
+</body>
+</html>
